@@ -1,0 +1,1585 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth" data-theme="warm-earth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Véra — Luxury Lifestyle &amp; Editorial House</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#994525',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#B85D3B',
+        'on-primary-container': '#060606',
+        'secondary': '#526350',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#D5E8D0',
+        'on-secondary-container': '#253424',
+        'tertiary': '#00696A',
+        'on-tertiary': '#FFFFFF',
+        'background': '#FFF8F6',
+        'on-background': '#221A17',
+        'surface': '#FFF8F6',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FFF1EC',
+        'surface-container': '#FCEAE5',
+        'surface-container-high': '#F6E4DF',
+        'surface-container-highest': '#F0DFDA',
+        'on-surface': '#221A17',
+        'on-surface-variant': '#55433C',
+        'outline': '#88726B',
+        'outline-variant': '#DBC1B9',
+        'inverse-surface': '#382E2B',
+        'inverse-on-surface': '#FFEDE8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Alata"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '600' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '600ms',
+        'media-zoom': '700ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'media-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'media-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,400..700;1,5..1200,400..600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* =========================================================
+       10-THEME DYNAMIC CSS VARIABLE SYSTEM
+       ========================================================= */
+    :root, [data-theme="warm-earth"] {
+      --t-primary: #994525;
+      --t-on-primary: #FFFFFF;
+      --t-accent: #526350;
+      --t-on-accent: #FFFFFF;
+      --t-bg: #FFF8F6;
+      --t-surface: #FFFFFF;
+      --t-surface-low: #FFF1EC;
+      --t-surface-high: #F6E4DF;
+      --t-text: #221A17;
+      --t-muted: #55433C;
+      --t-border: #DBC1B9;
+      --t-shadow: rgba(34, 26, 23, 0.08);
+      --t-glass: rgba(255, 248, 246, 0.92);
+    }
+    [data-theme="luxury"] {
+      --t-primary: #6B1D2F;
+      --t-on-primary: #FFFFFF;
+      --t-accent: #B38E4C;
+      --t-on-accent: #FFFFFF;
+      --t-bg: #FAF7F2;
+      --t-surface: #FFFFFF;
+      --t-surface-low: #F4EFE6;
+      --t-surface-high: #EAE2D3;
+      --t-text: #1F1718;
+      --t-muted: #5B4B4E;
+      --t-border: #D9CEBC;
+      --t-shadow: rgba(31, 23, 24, 0.09);
+      --t-glass: rgba(250, 247, 242, 0.80);
+    }
+    [data-theme="modern-corporate"] {
+      --t-primary: #1B365D;
+      --t-on-primary: #FFFFFF;
+      --t-accent: #C85A17;
+      --t-on-accent: #FFFFFF;
+      --t-bg: #F6F8FB;
+      --t-surface: #FFFFFF;
+      --t-surface-low: #EDF1F7;
+      --t-surface-high: #E0E7F0;
+      --t-text: #121C2B;
+      --t-muted: #4A596E;
+      --t-border: #CBD5E1;
+      --t-shadow: rgba(18, 28, 43, 0.08);
+      --t-glass: rgba(246, 248, 251, 0.82);
+    }
+    [data-theme="nature"] {
+      --t-primary: #234B35;
+      --t-on-primary: #FFFFFF;
+      --t-accent: #A85766;
+      --t-on-accent: #FFFFFF;
+      --t-bg: #F5F8F4;
+      --t-surface: #FFFFFF;
+      --t-surface-low: #EAF1E8;
+      --t-surface-high: #DCE6D9;
+      --t-text: #16231B;
+      --t-muted: #45594D;
+      --t-border: #C5D4C1;
+      --t-shadow: rgba(22, 35, 27, 0.08);
+      --t-glass: rgba(245, 248, 244, 0.80);
+    }
+    [data-theme="minimal"] {
+      --t-primary: #141414;
+      --t-on-primary: #FAF8F5;
+      --t-accent: #6E675F;
+      --t-on-accent: #FFFFFF;
+      --t-bg: #FAF8F5;
+      --t-surface: #FFFFFF;
+      --t-surface-low: #F2EFE9;
+      --t-surface-high: #E7E2D8;
+      --t-text: #141414;
+      --t-muted: #57534E;
+      --t-border: #D6D0C4;
+      --t-shadow: rgba(20, 20, 20, 0.07);
+      --t-glass: rgba(250, 248, 245, 0.82);
+    }
+    [data-theme="ocean"] {
+      --t-primary: #0D5C63;
+      --t-on-primary: #FFFFFF;
+      --t-accent: #C7523A;
+      --t-on-accent: #FFFFFF;
+      --t-bg: #F3F9F9;
+      --t-surface: #FFFFFF;
+      --t-surface-low: #E7F2F3;
+      --t-surface-high: #D6E8EA;
+      --t-text: #102528;
+      --t-muted: #3F5C60;
+      --t-border: #BCD5D8;
+      --t-shadow: rgba(16, 37, 40, 0.08);
+      --t-glass: rgba(243, 249, 249, 0.82);
+    }
+    [data-theme="creative"] {
+      --t-primary: #5A2D82;
+      --t-on-primary: #FFFFFF;
+      --t-accent: #A67500;
+      --t-on-accent: #FFFFFF;
+      --t-bg: #F9F6FC;
+      --t-surface: #FFFFFF;
+      --t-surface-low: #F1EBF8;
+      --t-surface-high: #E5DBF2;
+      --t-text: #1E1329;
+      --t-muted: #544266;
+      --t-border: #D4C5E5;
+      --t-shadow: rgba(30, 19, 41, 0.08);
+      --t-glass: rgba(249, 246, 252, 0.82);
+    }
+    [data-theme="soft-luxury"] {
+      --t-primary: #5C4033;
+      --t-on-primary: #FFFFFF;
+      --t-accent: #A36368;
+      --t-on-accent: #FFFFFF;
+      --t-bg: #FBF7F4;
+      --t-surface: #FFFFFF;
+      --t-surface-low: #F5ECE6;
+      --t-surface-high: #EBDDD4;
+      --t-text: #261C17;
+      --t-muted: #614E45;
+      --t-border: #DECBC0;
+      --t-shadow: rgba(38, 28, 23, 0.08);
+      --t-glass: rgba(251, 247, 244, 0.82);
+    }
+    [data-theme="fresh"] {
+      --t-primary: #1B6B56;
+      --t-on-primary: #FFFFFF;
+      --t-accent: #2B2D2F;
+      --t-on-accent: #FFFFFF;
+      --t-bg: #F3FAF7;
+      --t-surface: #FFFFFF;
+      --t-surface-low: #E6F4EE;
+      --t-surface-high: #D4EBE1;
+      --t-text: #14221D;
+      --t-muted: #3F5950;
+      --t-border: #BDD9CD;
+      --t-shadow: rgba(20, 34, 29, 0.08);
+      --t-glass: rgba(243, 250, 247, 0.82);
+    }
+    [data-theme="elegant"] {
+      --t-primary: #4D5933;
+      --t-on-primary: #FFFFFF;
+      --t-accent: #8C7751;
+      --t-on-accent: #FFFFFF;
+      --t-bg: #F9F8F3;
+      --t-surface: #FFFFFF;
+      --t-surface-low: #F0EFE5;
+      --t-surface-high: #E4E2D3;
+      --t-text: #1E2117;
+      --t-muted: #505443;
+      --t-border: #D2D0BE;
+      --t-shadow: rgba(30, 33, 23, 0.08);
+      --t-glass: rgba(249, 248, 243, 0.82);
+    }
+
+    /* Theme-reactive utility classes */
+    .t-bg { background-color: var(--t-bg); color: var(--t-text); transition: background-color 400ms ease, color 400ms ease; }
+    .t-surface { background-color: var(--t-surface); color: var(--t-text); }
+    .t-surface-low { background-color: var(--t-surface-low); color: var(--t-text); }
+    .t-surface-high { background-color: var(--t-surface-high); color: var(--t-text); }
+    .t-primary-btn { background-color: var(--t-primary); color: var(--t-on-primary); }
+    .t-accent-badge { background-color: var(--t-accent); color: var(--t-on-accent); }
+    .t-primary-text { color: var(--t-primary); }
+    .t-accent-text { color: var(--t-accent); }
+    .t-muted { color: var(--t-muted); }
+    .t-border { border-color: var(--t-border); }
+    .t-shadow { box-shadow: 0 24px 48px -12px var(--t-shadow); }
+    .t-glass { background-color: var(--t-glass); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+    .t-inverse { background-color: var(--t-text); color: var(--t-bg); }
+
+    /* Motion & Parallax */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 700ms cubic-bezier(0.22, 1, 0.36, 1), transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @keyframes heroZoom {
+      from { transform: scale(1.08); }
+      to { transform: scale(1.0); }
+    }
+    .hero-zoom-in {
+      animation: heroZoom 2200ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-float {
+      animation: gentleFloat 6s ease-in-out infinite;
+    }
+    @keyframes cinematicPan {
+      0%, 100% { transform: scale(1.02) translateX(0px); }
+      50% { transform: scale(1.08) translateX(-12px); }
+    }
+    .video-playing {
+      animation: cinematicPan 14s ease-in-out infinite;
+    }
+    .video-paused {
+      animation-play-state: paused;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-on-scroll { opacity: 1; transform: none; transition: none; }
+      .hero-zoom-in, .animate-float, .video-playing { animation: none !important; }
+    }
+
+    /* Hide scrollbar for horizontal collection rail */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+
+<body class="t-bg font-body antialiased selection:bg-primary selection:text-on-primary">
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-1 z-50 t-primary-btn transition-transform duration-100 origin-left" style="width: 100%; transform: scaleX(0);"></div>
+
+  <!-- =========================================================
+       SCENE 01 – PREMIUM NAVIGATION
+       ========================================================= -->
+  <header id="main-navbar" class="fixed top-0 inset-x-0 z-40 transition-all duration-state-change py-gutter-md px-gutter-md lg:px-gutter-xl">
+    <div class="max-w-7xl mx-auto rounded-full px-gutter-lg py-gutter-sm flex items-center justify-between transition-all duration-state-change" id="navbar-shell">
+      <!-- Brand Logo -->
+      <a href="#home" class="flex items-center gap-gutter-sm text-on-primary transition-colors duration-state-change" id="navbar-brand">
+        <span class="font-headline text-headline-md tracking-tight">MAISON VÉRA</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#home" class="nav-link font-label text-label-lg text-on-primary/90 hover:text-on-primary transition-colors">Home</a>
+        <a href="#about" class="nav-link font-label text-label-lg text-on-primary/90 hover:text-on-primary transition-colors">About</a>
+        <a href="#lifestyle" class="nav-link font-label text-label-lg text-on-primary/90 hover:text-on-primary transition-colors">Lifestyle</a>
+        <a href="#collections" class="nav-link font-label text-label-lg text-on-primary/90 hover:text-on-primary transition-colors">Collections</a>
+        <a href="#stories" class="nav-link font-label text-label-lg text-on-primary/90 hover:text-on-primary transition-colors">Stories</a>
+        <a href="#experiences" class="nav-link font-label text-label-lg text-on-primary/90 hover:text-on-primary transition-colors">Experiences</a>
+        <a href="#contact" class="nav-link font-label text-label-lg text-on-primary/90 hover:text-on-primary transition-colors">Contact</a>
+      </nav>
+
+      <!-- Actions: Theme Switcher + CTA + Mobile Menu -->
+      <div class="flex items-center gap-gutter-sm">
+        <div class="relative">
+          <button id="theme-toggle-btn" type="button" aria-expanded="false" aria-controls="theme-popover" class="inline-flex items-center gap-gutter-xs rounded-full t-glass t-border border px-gutter-md py-gutter-xs text-on-surface transition-transform duration-state-change hover:-translate-y-0.5">
+            <span class="material-symbols-outlined text-body-md t-primary-text" aria-hidden="true">palette</span>
+            <span id="active-theme-label" class="font-label text-label-sm uppercase hidden sm:inline">Warm Earth</span>
+          </button>
+
+          <!-- 10-Theme Selector Popover -->
+          <div id="theme-popover" hidden class="absolute right-0 mt-gutter-sm w-72 sm:w-80 rounded-lg t-surface t-border border t-shadow p-gutter-md z-50">
+            <div class="flex items-center justify-between mb-gutter-sm pb-gutter-xs border-b t-border">
+              <span class="font-label text-label-sm uppercase t-muted">Select Palette (10)</span>
+              <button id="close-theme-popover" type="button" aria-label="Close theme selector" class="t-muted hover:opacity-75">
+                <span class="material-symbols-outlined text-body-md">close</span>
+              </button>
+            </div>
+            <div id="theme-list" class="grid grid-cols-2 gap-gutter-xs"></div>
+          </div>
+        </div>
+
+        <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center rounded-full t-primary-btn px-gutter-lg py-gutter-xs font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5">
+          <span data-design-text-token="label-lg">Private Salon</span>
+        </a>
+
+        <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full t-glass t-border border text-on-surface">
+          <span class="material-symbols-outlined text-headline-sm">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Full-Screen Overlay Menu -->
+  <div id="mobile-menu-overlay" hidden class="fixed inset-0 z-50 t-bg flex flex-col justify-between p-gutter-xl">
+    <div class="flex items-center justify-between">
+      <span class="font-headline text-headline-md">MAISON VÉRA</span>
+      <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="w-11 h-11 rounded-full border t-border flex items-center justify-center">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md my-auto">
+      <a href="#home" class="mobile-nav-link font-headline text-display-md-mobile hover:opacity-70">Home</a>
+      <a href="#about" class="mobile-nav-link font-headline text-display-md-mobile hover:opacity-70">About</a>
+      <a href="#lifestyle" class="mobile-nav-link font-headline text-display-md-mobile hover:opacity-70">Lifestyle</a>
+      <a href="#collections" class="mobile-nav-link font-headline text-display-md-mobile hover:opacity-70">Collections</a>
+      <a href="#stories" class="mobile-nav-link font-headline text-display-md-mobile hover:opacity-70">Stories</a>
+      <a href="#experiences" class="mobile-nav-link font-headline text-display-md-mobile hover:opacity-70">Experiences</a>
+      <a href="#contact" class="mobile-nav-link font-headline text-display-md-mobile hover:opacity-70">Contact</a>
+    </nav>
+    <div class="pt-gutter-lg border-t t-border flex items-center justify-between">
+      <span class="font-label text-label-sm uppercase t-muted">Paris · Milan · Kyoto</span>
+      <a href="#contact" class="mobile-nav-link rounded-full t-primary-btn px-gutter-lg py-gutter-sm font-label text-label-lg">Private Salon</a>
+    </div>
+  </div>
+
+  <main class="min-h-[1024px] overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- =========================================================
+         SCENE 02 – CINEMATIC HERO
+         ========================================================= -->
+    <section id="home" class="relative min-h-[1024px] flex items-end pb-section pt-32 px-gutter-md lg:px-gutter-xl overflow-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <!-- Background Imagery with entry zoom & parallax -->
+      <div class="absolute inset-0 z-0 overflow-hidden">
+        <img id="hero-bg-img" src="https://lh3.googleusercontent.com/aida/ALJJyrC7he4gzOoU-EQpXhJO1j3wxc5zXcvZ0kABwYt9eCKtoGPZnRQ1_lnriMotBi3S5wfK-7FdwIVxTTzyui4DMSBMRL8PtsEQ2s_fN7WoBgh6VYcXsrDUlO7xM9B6nmCKkVuDCWX32DRTvBxYo4L3vIYktczJ8HFtu3YxEGwZBxRRBTyXViq3HaVbTedye3YjYynLrolT5CHYgNcl69DmH7sVVqbtxpTXkcF6o64ZCmFoN13nO924" alt="Woman in flowing terracotta silk evening dress on a sunlit limestone terrace" class="w-full h-full object-cover hero-zoom-in">
+        <div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/65 to-on-surface/65"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <span class="inline-flex w-fit items-center gap-gutter-sm rounded-full bg-on-surface/70 backdrop-blur-md border border-on-primary/25 px-gutter-md py-gutter-xs font-label text-label-sm uppercase text-on-primary">
+            Dresses · Skincare · Rituals
+          </span>
+          <h1 data-design-text-token="display-xl" class="font-headline text-display-xl-mobile md:text-display-xl text-on-primary text-balance">
+            Dressed in Light, Rooted in Ritual
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-primary/90 max-w-xl text-pretty">
+            Fluid silk dresses, cold-pressed botanical skincare, and timeless wardrobe essentials crafted for modern, unhurried living.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#collections" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full t-primary-btn px-gutter-xl py-gutter-md font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5">
+              <span data-design-text-token="label-lg">Shop Dresses &amp; Skincare</span>
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="#stories" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-on-surface/70 backdrop-blur-md border border-on-primary/40 text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change hover:bg-on-surface/85">
+              <span data-design-text-token="label-lg">Read the Journal</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating Glass Info Card -->
+        <div class="lg:col-span-4 flex flex-col items-start lg:items-end gap-gutter-lg">
+          <div class="animate-float w-full max-w-sm rounded-lg t-glass t-border border p-gutter-lg t-shadow">
+            <div class="flex items-center justify-between mb-gutter-sm">
+              <span class="font-label text-label-sm uppercase t-primary-text">New Capsule</span>
+              <span class="material-symbols-outlined t-accent-text text-headline-sm" aria-hidden="true">south_east</span>
+            </div>
+            <h2 class="font-headline text-headline-md mb-gutter-xs">Solstice Silk &amp; Glow</h2>
+            <p class="font-body text-body-sm t-muted mb-gutter-md">
+              Hand-draped bias-cut gowns paired with our Neroli &amp; Camellia barrier serum.
+            </p>
+            <a href="#products" class="inline-flex items-center gap-gutter-xs font-label text-label-lg t-primary-text hover:underline">
+              <span>Explore Capsule</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+
+          <a href="#about" class="hidden lg:inline-flex items-center gap-gutter-sm text-on-primary/80 hover:text-on-primary font-label text-label-sm uppercase">
+            <span>Scroll to Discover</span>
+            <span class="material-symbols-outlined animate-bounce text-body-lg" aria-hidden="true">south</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 03 – LIFESTYLE INTRODUCTION (Asymmetrical 5/7)
+         ========================================================= -->
+    <section id="about" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center reveal-on-scroll">
+        <!-- Left 5 Cols: Editorial Copy -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <span class="font-label text-label-sm uppercase t-primary-text">01 · Maison Philosophy</span>
+          <h2 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-balance">
+            Silhouettes that breathe, skincare that restores.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg t-muted text-pretty">
+            Founded between Paris and Milan, Maison Véra unites heritage dressmakers, botanical formulators, and leather artisans to elevate everyday personal rituals.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md t-muted text-pretty">
+            From bias-cut mulberry silk gowns to cold-pressed camellia serums, every piece is designed to move effortlessly with your skin and your calendar.
+          </p>
+          <div class="pt-gutter-sm">
+            <a href="#philosophy" class="inline-flex items-center gap-gutter-sm rounded-full border t-border t-surface px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change hover:opacity-80">
+              <span>Discover Our Craft</span>
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 7 Cols: Overlapping Image Composition -->
+        <div class="lg:col-span-7 relative">
+          <div class="rounded-xl overflow-hidden t-shadow">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHfkLB0028BG2An7TFXyBE4RGmFNnKE0kC9vn_OJtVRDyMXI5fXhwn8vRdBcfWRSQ-fO9hP_QUTPohM10Ke21pxzEJkseaEQENXFozPyMucCw4nU6qdCqQrB9i1I3WodrZMKUBqDeGT1sT49ENkK5Tlw5bTRRvwq3EMaIsz7ovbuLYtYgABiAAbZODGRJskSkowl7GzpcXQb1KuAy0JkBvD2eTOa0t0rqO4c_F7rK01vmzjDBOxRcWfnrFnK3b7w" alt="Parisian dressmaking atelier with draped champagne silk" loading="lazy" class="w-full h-96 md:h-[460px] object-cover transition-transform duration-media-zoom hover:scale-105">
+          </div>
+          <!-- Floating Secondary Frame -->
+          <div class="hidden sm:flex flex-col gap-gutter-sm w-64 rounded-lg t-surface t-border border p-gutter-md t-shadow absolute -bottom-8 -left-6">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcDhRo-z6rsM5kdwXcXcIVx86x53pH8nnO1axNHsORi6yWm7AcW_eF7JwJnwUSLHwh7vTGBQa1cZvrWmbZgMo5TIWL674ndlZxbTJHgHeNo7D3qozhuivQDFTLoLPPVe8oHNnU1hN6n12mCVZifwESXXjaRP3UeF27YapKmYEgUBCv-I1HGu5g_VkexshnwKsrX0W8aQN9yvWbzCEQaUDIR-eLUBQ_C0ZOyBUO0GclQN1J55Nv-DAp" alt="Botanical hyaluronic serum and rose quartz" loading="lazy" class="w-full h-36 object-cover rounded-md">
+            <div>
+              <span class="font-label text-label-sm uppercase t-accent-text">Botanical Lab</span>
+              <p class="font-headline text-headline-sm">100% Cold-Pressed Actives</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 04 – LIFESTYLE CATEGORIES (Editorial Bento Grid)
+         ========================================================= -->
+    <section id="lifestyle" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl t-surface-low">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl reveal-on-scroll">
+          <div>
+            <span class="font-label text-label-sm uppercase t-primary-text">02 · Six Worlds</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg mt-gutter-xs">Lifestyle Categories</h2>
+          </div>
+          <p class="font-body text-body-md t-muted max-w-md">
+            Six pillars of modern living, each curated with architectural restraint and tactile warmth.
+          </p>
+        </div>
+
+        <!-- Asymmetrical Bento Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg reveal-on-scroll">
+          <!-- Fashion & Dresses (Tall 5 cols) -->
+          <a href="#collections" class="group md:col-span-5 relative rounded-xl overflow-hidden min-h-80 md:min-h-[420px] flex items-end p-gutter-lg t-shadow">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5_RQbZX46Lpf9sGWYEfezD4VHcZrG0lPZNKae6x9x032AdrEBk5KHYjgaF0EzQINkOfiUHDiXHRPABoT7kt2OQ7NvWse_Y4AqkmhoYHDCRDDl2rqtapXQRfBkAkvlFNWw1UbdZ9kRE51h_Ip_1JoE6BfkEjhBe3lBEcAAWyX9RpOpgFHvLF_eZycxWB9VqE8b9_89Tx_nDJkLPP8U7xRzsij90A4w8Vv2Nyw95w0AwcpA2SSX70G2Wg" alt="Pleated ivory silk midi dress" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/55 to-transparent"></div>
+            <div class="relative z-10 text-on-primary">
+              <span class="font-label text-label-sm uppercase opacity-80">Dresses &amp; Tailoring</span>
+              <h3 class="font-headline text-headline-lg mt-gutter-xs">Fashion &amp; Style</h3>
+              <p class="font-body text-body-sm opacity-90 mt-gutter-xs">Pleated silk midi dresses, evening slips, and draped coats.</p>
+            </div>
+          </a>
+
+          <!-- Skincare & Beauty (Wide 7 cols) -->
+          <a href="#products" class="group md:col-span-7 relative rounded-xl overflow-hidden min-h-80 md:min-h-[420px] flex items-end p-gutter-lg t-shadow">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQtQK8LbmBqqHwqb7pNEwrJXTNvltdu2DFfwVs2UWGD9ZqRQBuCUd3HDN758DIHodNf4mMkp96w2nQV2lm8pQtS9Lzm_vtf_HmrNTYtzkDQKxw9HlNJw1xbnrC-snAKFf45Wc4dpgHMURvh4eHW960mr1IU_HaXCRFR5W1FQ3Oz3JDYrYYpreb1w_mgiuktBmVFfQ2DvhYCc22mJm4zEanHt_lpsgGRsG9H9Djh5JxGt9UgA1bDhyR3Q" alt="Skincare and botanical facial ritual" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/55 to-transparent"></div>
+            <div class="relative z-10 text-on-primary">
+              <span class="font-label text-label-sm uppercase opacity-80">Skincare &amp; Glow</span>
+              <h3 class="font-headline text-headline-lg mt-gutter-xs">Beauty &amp; Wellness</h3>
+              <p class="font-body text-body-sm opacity-90 mt-gutter-xs">Hyaluronic botanical serums, barrier creams, and facial oils.</p>
+            </div>
+          </a>
+
+          <!-- Leather & Accessories (4 cols) -->
+          <a href="#products" class="group md:col-span-4 relative rounded-xl overflow-hidden min-h-72 flex items-end p-gutter-lg t-shadow">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBneeiBBBRljVGoZDJK7ZrJmEvM-8ovME12OgHIutnpGd5lKgQRW398z19qubC-Ake4lmd270whYwCzgesP7U3eqKr2QsjJkfg24aaCGrSxpzQS6TLmK3juNhkVvS6kFrfKmCTu9zzxglLon6DhzDupyORv6UAru-EKhgvzKMRW2GwTzvVsQp_ZJQ0zcqabZcmuM61Jq0caUGu1jQ9YOoqI-WRNuUfYgjJ7bA--_tYA4DRcIiGNZIusFw" alt="Sculptural leather handbag" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/55 to-transparent"></div>
+            <div class="relative z-10 text-on-primary">
+              <span class="font-label text-label-sm uppercase opacity-80">Leather &amp; Jewelry</span>
+              <h3 class="font-headline text-headline-md mt-gutter-xs">Accessories &amp; Bags</h3>
+              <p class="font-body text-body-sm opacity-90 mt-gutter-xs">Vegetable-tanned totes and sculpted gold hoops.</p>
+            </div>
+          </a>
+
+          <!-- Home & Living (4 cols) -->
+          <a href="#collections" class="group md:col-span-4 relative rounded-xl overflow-hidden min-h-72 flex items-end p-gutter-lg t-shadow">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCS3WWiyC9BrXlRQ1EHx8-3CY5Z7HtYstBBMmYgZj3ZlowY5fFWqtana4QP1z4NbUuQ8UzJ-MjVhqoWXOx8pbUqJW3ijNxW9rO40VgBijN973rxUWdwxrzLwpsfkP6qm-UGzDsnmUPUnc0kc3flafHnc4QWOOXpFjhee5SLHjTkPBUO5xBJ0JrpMWBbs3SmtTZ4pbDo8w3UkMe8cNlmB2OkN2dPhcq-jfC9zmrzyaOdLXA" alt="Home and Living interior" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/55 to-transparent"></div>
+            <div class="relative z-10 text-on-primary">
+              <span class="font-label text-label-sm uppercase opacity-80">Sanctuary</span>
+              <h3 class="font-headline text-headline-md mt-gutter-xs">Home &amp; Living</h3>
+              <p class="font-body text-body-sm opacity-90 mt-gutter-xs">Cashmere throws, linen bedding, and scented candles.</p>
+            </div>
+          </a>
+
+          <!-- Food & Culture (4 cols) -->
+          <a href="#stories" class="group md:col-span-4 relative rounded-xl overflow-hidden min-h-72 flex items-end p-gutter-lg t-shadow">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrATdSL2gmiOFHngUq_h6P1GA6V-FaiOzYXh8h7q4jcM-jVZIQ87HIwAzY33KiiHcuW6Kqvz4tXAyfSNyImruRo-LK7VFULONo1W-EAOPEhr34yT2lH3AuYYAkGDa3WlYvjdCeHmbOoLAp3Ze2ZxA_7qdXKitNnAoGXZT1L80_q0E2sfsvenP-dGOL-v4k2gl-3MsdRr1f9V67EZSF1rhPZB5tHpcpTd_Tm00JEkc_v3jlc" alt="Food and Culture dining table" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/55 to-transparent"></div>
+            <div class="relative z-10 text-on-primary">
+              <span class="font-label text-label-sm uppercase opacity-80">Table</span>
+              <h3 class="font-headline text-headline-md mt-gutter-xs">Food &amp; Culture</h3>
+              <p class="font-body text-body-sm opacity-90 mt-gutter-xs">Matcha rituals, organic teas, and Mediterranean dining.</p>
+            </div>
+          </a>
+
+          <!-- Fitness & Health (Full width horizontal feature) -->
+          <a href="#experiences" class="group md:col-span-12 relative rounded-xl overflow-hidden min-h-64 flex items-end p-gutter-xl t-shadow">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDn5Gyi8jYKCuPotxUKn24dw6XyS3QuGKYCzpAezVa4GFpLY_6EhsTnl7lMy98uHfRVDcSReQhH5cmgXSLGtIy9glq7m6RzJO-nwLdWnm_i1uV4PTtoVVfX_EXZefSM0nlZTDCtc0zJ5qPFxD-ijAzkG8yGo0Q8xtHnDlymSgnf7eKflCCrbhbR0z46hZKgxoWeBBr7R-1Aw9rzc71xdvZ1OGnFb13c4L5i9iP0M8HqKejW4Q" alt="Fitness and Health movement studio" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-r from-on-surface/85 via-on-surface/50 to-transparent"></div>
+            <div class="relative z-10 text-on-primary max-w-lg">
+              <span class="font-label text-label-sm uppercase opacity-80">Movement &amp; Radiance</span>
+              <h3 class="font-headline text-headline-lg mt-gutter-xs">Fitness &amp; Health</h3>
+              <p class="font-body text-body-md opacity-90 mt-gutter-xs">Sculpted activewear sets, reformer Pilates, and restorative longevity rituals.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 05 – FEATURED COLLECTIONS (Horizontal Rail)
+         ========================================================= -->
+    <section id="collections" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl reveal-on-scroll">
+        <div>
+          <span class="font-label text-label-sm uppercase t-primary-text">03 · Seasonal Editions</span>
+          <h2 class="font-headline text-display-lg-mobile md:text-display-lg mt-gutter-xs">Featured Collections</h2>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="col-prev" type="button" aria-label="Previous collection" class="w-11 h-11 rounded-full border t-border t-surface flex items-center justify-center hover:opacity-75">
+            <span class="material-symbols-outlined">west</span>
+          </button>
+          <button id="col-next" type="button" aria-label="Next collection" class="w-11 h-11 rounded-full border t-border t-surface flex items-center justify-center hover:opacity-75">
+            <span class="material-symbols-outlined">east</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="collections-track" class="flex gap-gutter-lg overflow-x-auto no-scrollbar snap-x snap-mandatory pb-gutter-md">
+        <!-- Collection 1 -->
+        <article class="snap-start shrink-0 w-full md:w-[680px] rounded-xl overflow-hidden t-surface t-border border t-shadow">
+          <div class="relative h-72 md:h-96 overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwhSYoOWdUzdOWJcIxDYdn6gU9SkasDVr_PXK0LtgxI45E3fBzKwzfQkD2jbxDYkK8WB-DJWktOTZTA2BXJLUEgvJn_KLfsJbnw21vRjvUzuSmejxqQA8bskn4tX3Le75We8T2_DYiHFnFZZ2urp6XyBDcihUaypi51ZMp3YR2Oe7J0MB5tnTSApd6eXxScEHTdtbkHL4Bsk2w9J3AsG3bV1JHwvmT9DJdaAerPLRXbgeUPpv8Aw" alt="Solstice Silk Dresses Collection" loading="lazy" class="w-full h-full object-cover object-top">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full t-glass px-gutter-md py-gutter-xs font-label text-label-sm uppercase">Autumn / Winter</span>
+          </div>
+          <div class="p-gutter-xl flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+            <div>
+              <h3 class="font-headline text-headline-lg">Solstice Silk Dresses</h3>
+              <p class="font-body text-body-md t-muted mt-gutter-xs max-w-md">Bias-cut evening gowns and pleated silhouettes draped in fluid mulberry silk.</p>
+            </div>
+            <a href="#products" class="shrink-0 inline-flex items-center gap-gutter-xs rounded-full t-primary-btn px-gutter-lg py-gutter-sm font-label text-label-lg">
+              <span>Explore Collection</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Collection 2 -->
+        <article class="snap-start shrink-0 w-full md:w-[680px] rounded-xl overflow-hidden t-surface t-border border t-shadow">
+          <div class="relative h-72 md:h-96 overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQtQK8LbmBqqHwqb7pNEwrJXTNvltdu2DFfwVs2UWGD9ZqRQBuCUd3HDN758DIHodNf4mMkp96w2nQV2lm8pQtS9Lzm_vtf_HmrNTYtzkDQKxw9HlNJw1xbnrC-snAKFf45Wc4dpgHMURvh4eHW960mr1IU_HaXCRFR5W1FQ3Oz3JDYrYYpreb1w_mgiuktBmVFfQ2DvhYCc22mJm4zEanHt_lpsgGRsG9H9Djh5JxGt9UgA1bDhyR3Q" alt="Botanical Skincare Rituals" loading="lazy" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full t-glass px-gutter-md py-gutter-xs font-label text-label-sm uppercase">Botanical Formulations</span>
+          </div>
+          <div class="p-gutter-xl flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+            <div>
+              <h3 class="font-headline text-headline-lg">Botanical Skincare Rituals</h3>
+              <p class="font-body text-body-md t-muted mt-gutter-xs max-w-md">Cold-pressed facial serums, barrier creams, and cellular elixirs for luminous skin.</p>
+            </div>
+            <a href="#products" class="shrink-0 inline-flex items-center gap-gutter-xs rounded-full t-primary-btn px-gutter-lg py-gutter-sm font-label text-label-lg">
+              <span>Explore Collection</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Collection 3 -->
+        <article class="snap-start shrink-0 w-full md:w-[680px] rounded-xl overflow-hidden t-surface t-border border t-shadow">
+          <div class="relative h-72 md:h-96 overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBneeiBBBRljVGoZDJK7ZrJmEvM-8ovME12OgHIutnpGd5lKgQRW398z19qubC-Ake4lmd270whYwCzgesP7U3eqKr2QsjJkfg24aaCGrSxpzQS6TLmK3juNhkVvS6kFrfKmCTu9zzxglLon6DhzDupyORv6UAru-EKhgvzKMRW2GwTzvVsQp_ZJQ0zcqabZcmuM61Jq0caUGu1jQ9YOoqI-WRNuUfYgjJ7bA--_tYA4DRcIiGNZIusFw" alt="Atelier Leather &amp; Cashmere" loading="lazy" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full t-glass px-gutter-md py-gutter-xs font-label text-label-sm uppercase">Leather &amp; Accessories</span>
+          </div>
+          <div class="p-gutter-xl flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+            <div>
+              <h3 class="font-headline text-headline-lg">Atelier Leather &amp; Cashmere</h3>
+              <p class="font-body text-body-md t-muted mt-gutter-xs max-w-md">Sculptural vegetable-tanned handbags and brushed cashmere wraps crafted in Florence.</p>
+            </div>
+            <a href="#products" class="shrink-0 inline-flex items-center gap-gutter-xs rounded-full t-primary-btn px-gutter-lg py-gutter-sm font-label text-label-lg">
+              <span>Explore Collection</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 06 – TRENDING / WHAT'S NEW (Interactive Filters)
+         ========================================================= -->
+    <section id="trending" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl t-surface-low">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div>
+            <span class="font-label text-label-sm uppercase t-primary-text">04 · Curated Radar</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg mt-gutter-xs">Trending &amp; What’s New</h2>
+          </div>
+
+          <!-- Filter Chips -->
+          <div class="flex flex-wrap gap-gutter-sm" role="tablist" aria-label="Filter trending items">
+            <button type="button" data-filter="all" aria-pressed="true" class="trending-filter-btn rounded-full t-primary-btn px-gutter-lg py-gutter-xs font-label text-label-lg transition-colors">All</button>
+            <button type="button" data-filter="arrivals" aria-pressed="false" class="trending-filter-btn rounded-full t-surface t-border border px-gutter-lg py-gutter-xs font-label text-label-lg transition-colors">New Arrivals</button>
+            <button type="button" data-filter="experiences" aria-pressed="false" class="trending-filter-btn rounded-full t-surface t-border border px-gutter-lg py-gutter-xs font-label text-label-lg transition-colors">Experiences</button>
+            <button type="button" data-filter="picks" aria-pressed="false" class="trending-filter-btn rounded-full t-surface t-border border px-gutter-lg py-gutter-xs font-label text-label-lg transition-colors">Editorial Picks</button>
+          </div>
+        </div>
+
+        <div id="trending-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <article data-category="arrivals" class="trending-card group rounded-lg t-surface t-border border p-gutter-md flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-1">
+            <div class="rounded-md overflow-hidden h-56">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwhSYoOWdUzdOWJcIxDYdn6gU9SkasDVr_PXK0LtgxI45E3fBzKwzfQkD2jbxDYkK8WB-DJWktOTZTA2BXJLUEgvJn_KLfsJbnw21vRjvUzuSmejxqQA8bskn4tX3Le75We8T2_DYiHFnFZZ2urp6XyBDcihUaypi51ZMp3YR2Oe7J0MB5tnTSApd6eXxScEHTdtbkHL4Bsk2w9J3AsG3bV1JHwvmT9DJdaAerPLRXbgeUPpv8Aw" alt="Burgundy Satin Slip Dress" loading="lazy" class="w-full h-full object-cover object-top transition-transform duration-media-zoom group-hover:scale-105">
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase t-accent-text">New Arrival</span>
+              <h3 class="font-headline text-headline-md mt-gutter-xs">Burgundy Satin Slip Dress</h3>
+              <p class="font-body text-body-sm t-muted mt-gutter-xs">Bias-cut Italian mulberry satin with fluid evening drape.</p>
+            </div>
+          </article>
+
+          <article data-category="picks" class="trending-card group rounded-lg t-surface t-border border p-gutter-md flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-1">
+            <div class="rounded-md overflow-hidden h-56">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcDhRo-z6rsM5kdwXcXcIVx86x53pH8nnO1axNHsORi6yWm7AcW_eF7JwJnwUSLHwh7vTGBQa1cZvrWmbZgMo5TIWL674ndlZxbTJHgHeNo7D3qozhuivQDFTLoLPPVe8oHNnU1hN6n12mCVZifwESXXjaRP3UeF27YapKmYEgUBCv-I1HGu5g_VkexshnwKsrX0W8aQN9yvWbzCEQaUDIR-eLUBQ_C0ZOyBUO0GclQN1J55Nv-DAp" alt="Hyaluronic Botanical Serum" loading="lazy" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase t-accent-text">Editorial Pick</span>
+              <h3 class="font-headline text-headline-md mt-gutter-xs">Hyaluronic Botanical Serum</h3>
+              <p class="font-body text-body-sm t-muted mt-gutter-xs">Triple-weight hydration infused with white camellia peptides.</p>
+            </div>
+          </article>
+
+          <article data-category="arrivals" class="trending-card group rounded-lg t-surface t-border border p-gutter-md flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-1">
+            <div class="rounded-md overflow-hidden h-56">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPxK4iKPQUNUDEnQzMiEMu9fOl2-mtFya4oDSJKRb6v5Bbn8Dpfjz-uH4ha62TOEjptoCeCdVIUC7SOD5kbmLMu-IiTjNbWHpDyHm0omph7zudQ2dve-cr6aSNdnsFNMacyXM05hl2ODrhRX-Vbbjd29NM4ur0_NqRi19NuGZA-2-azPtvyMOudhz3ke-Dd6h4MD_Ek9gWSlbcVbVdyC0WltQhKMAGhId5Z6HYEUC2WaKpGjMVZBo" alt="Camellia Barrier Cream" loading="lazy" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase t-accent-text">New Arrival</span>
+              <h3 class="font-headline text-headline-md mt-gutter-xs">Camellia Barrier Cream</h3>
+              <p class="font-body text-body-sm t-muted mt-gutter-xs">Whipped ceramide balm for overnight cellular recovery.</p>
+            </div>
+          </article>
+
+          <article data-category="experiences" class="trending-card group rounded-lg t-surface t-border border p-gutter-md flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-1">
+            <div class="rounded-md overflow-hidden h-56">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBneeiBBBRljVGoZDJK7ZrJmEvM-8ovME12OgHIutnpGd5lKgQRW398z19qubC-Ake4lmd270whYwCzgesP7U3eqKr2QsjJkfg24aaCGrSxpzQS6TLmK3juNhkVvS6kFrfKmCTu9zzxglLon6DhzDupyORv6UAru-EKhgvzKMRW2GwTzvVsQp_ZJQ0zcqabZcmuM61Jq0caUGu1jQ9YOoqI-WRNuUfYgjJ7bA--_tYA4DRcIiGNZIusFw" alt="Sculpted Cognac Leather Tote" loading="lazy" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase t-accent-text">Editorial Pick</span>
+              <h3 class="font-headline text-headline-md mt-gutter-xs">Sculpted Leather Tote</h3>
+              <p class="font-body text-body-sm t-muted mt-gutter-xs">Hand-stitched calfskin silhouette with brushed brass hardware.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 07 – EDITORIAL STORIES (Asymmetrical Magazine)
+         ========================================================= -->
+    <section id="stories" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl reveal-on-scroll">
+        <div>
+          <span class="font-label text-label-sm uppercase t-primary-text">05 · The Journal</span>
+          <h2 class="font-headline text-display-lg-mobile md:text-display-lg mt-gutter-xs">Editorial Stories</h2>
+        </div>
+        <p class="font-body text-body-md t-muted max-w-md">
+          Long-form essays on couture dressmaking, cold-pressed skincare actives, and the artisans shaping contemporary elegance.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Featured Large Article (7 cols) -->
+        <article class="lg:col-span-7 group rounded-xl overflow-hidden t-surface t-border border t-shadow flex flex-col">
+          <div class="overflow-hidden h-80 md:h-[400px]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmkrjVraU44gV09cAAi07UrlfEw9lPQsd3z9VJZlpW9vLHzO4wn6TXdD4Co-zuBJ-E11SWerBy2plni1rN05qFeFhPizWPOxc8zLKumYmneLSSOSVYsMrFHTKY3cE05oYsGRazbq4z4FETmSumIQ9yP0C1RSBN30M9MkKwQfsVUJZ6hPfoqcr1rrGJnBxE6AQSIx_vO_3EF5IZX3o-QabQePHF_DhgybELj3S84ifT5YYetsIYfsXJ0oaEgFUH" alt="Backstage at Paris couture salon presentation" loading="lazy" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+          </div>
+          <div class="p-gutter-xl flex flex-col gap-gutter-md flex-1 justify-between">
+            <div>
+              <div class="flex flex-wrap items-center gap-gutter-md font-label text-label-sm uppercase t-muted mb-gutter-sm">
+                <span class="t-primary-text">Couture &amp; Drape</span>
+                <span>·</span>
+                <span class="tabular-nums">Dec 18, 2026</span>
+                <span>·</span>
+                <span class="tabular-nums">7 min read</span>
+              </div>
+              <h3 class="font-headline text-headline-lg mb-gutter-sm">The Architecture of Bias-Cut Silk: Inside Our Paris Salon</h3>
+              <p class="font-body text-body-md t-muted">
+                How our head patternmakers sculpt liquid mulberry satin and sun-pleated organza to move effortlessly with the body.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-md border-t t-border">
+              <span class="font-body text-body-sm t-muted">By Claire Moreau</span>
+              <button type="button" data-story="kyoto" class="read-story-btn inline-flex items-center gap-gutter-xs font-label text-label-lg t-primary-text hover:underline">
+                <span>Read Essay</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Smaller Stacked Stories (5 cols) -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <article class="rounded-lg t-surface t-border border p-gutter-lg flex flex-col gap-gutter-sm t-shadow">
+            <div class="flex items-center gap-gutter-sm font-label text-label-sm uppercase t-muted">
+              <span class="t-accent-text">Skincare Lab</span>
+              <span>·</span>
+              <span class="tabular-nums">Dec 11, 2026</span>
+              <span>·</span>
+              <span class="tabular-nums">5 min read</span>
+            </div>
+            <h3 class="font-headline text-headline-md">Cold-Pressed Camellia &amp; Barrier Repair</h3>
+            <p class="font-body text-body-sm t-muted">By Dr. Sofia Conti — Why unheated botanical actives preserve cellular potency.</p>
+            <button type="button" data-story="puglia" class="read-story-btn w-fit font-label text-label-lg t-primary-text hover:underline mt-gutter-xs">Read more →</button>
+          </article>
+
+          <article class="rounded-lg t-surface t-border border p-gutter-lg flex flex-col gap-gutter-sm t-shadow">
+            <div class="flex items-center gap-gutter-sm font-label text-label-sm uppercase t-muted">
+              <span class="t-accent-text">Leathercraft</span>
+              <span>·</span>
+              <span class="tabular-nums">Dec 04, 2026</span>
+              <span>·</span>
+              <span class="tabular-nums">4 min read</span>
+            </div>
+            <h3 class="font-headline text-headline-md">Saddle Stitch &amp; Patina: Florence Tannery Notes</h3>
+            <p class="font-body text-body-sm t-muted">By Matteo Bellini — Vegetable-tanned calfskin designed to age gracefully over decades.</p>
+            <button type="button" data-story="normandy" class="read-story-btn w-fit font-label text-label-lg t-primary-text hover:underline mt-gutter-xs">Read more →</button>
+          </article>
+
+          <article class="rounded-lg t-surface t-border border p-gutter-lg flex flex-col gap-gutter-sm t-shadow">
+            <div class="flex items-center gap-gutter-sm font-label text-label-sm uppercase t-muted">
+              <span class="t-accent-text">Evening Rituals</span>
+              <span>·</span>
+              <span class="tabular-nums">Nov 27, 2026</span>
+              <span>·</span>
+              <span class="tabular-nums">6 min read</span>
+            </div>
+            <h3 class="font-headline text-headline-md">The Five-Minute Facial Gua Sha &amp; Oil Ritual</h3>
+            <p class="font-body text-body-sm t-muted">By Elena Rossi — Lymphatic sculpting with neroli elixir and rose quartz.</p>
+            <button type="button" data-story="engadin" class="read-story-btn w-fit font-label text-label-lg t-primary-text hover:underline mt-gutter-xs">Read more →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 08 – IMMERSIVE IMAGE GALLERY (Masonry + Lightbox)
+         ========================================================= -->
+    <section id="gallery" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl t-surface-low">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div>
+            <span class="font-label text-label-sm uppercase t-primary-text">06 · Visual Archive</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg mt-gutter-xs">Immersive Gallery</h2>
+          </div>
+          <p class="font-body text-body-md t-muted">Select any photograph to open the full-resolution lightbox.</p>
+        </div>
+
+        <div class="columns-1 sm:columns-2 lg:columns-3 gap-gutter-lg space-y-gutter-lg">
+          <button type="button" data-lightbox="../../images/dress_silk_gown.jpg" data-caption="Ivory pleated silk midi dress photographed in natural studio light" class="lightbox-trigger group relative block w-full rounded-lg overflow-hidden t-shadow text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5_RQbZX46Lpf9sGWYEfezD4VHcZrG0lPZNKae6x9x032AdrEBk5KHYjgaF0EzQINkOfiUHDiXHRPABoT7kt2OQ7NvWse_Y4AqkmhoYHDCRDDl2rqtapXQRfBkAkvlFNWw1UbdZ9kRE51h_Ip_1JoE6BfkEjhBe3lBEcAAWyX9RpOpgFHvLF_eZycxWB9VqE8b9_89Tx_nDJkLPP8U7xRzsij90A4w8Vv2Nyw95w0AwcpA2SSX70G2Wg" alt="Ivory pleated silk midi dress" loading="lazy" class="w-full h-auto object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-gutter-md">
+              <span class="font-body text-body-sm text-on-primary">Pleated Silk Midi · Dresses</span>
+            </div>
+          </button>
+
+          <button type="button" data-lightbox="../../images/skincare_ritual.jpg" data-caption="Morning botanical facial oil ritual in sunlit travertine bath" class="lightbox-trigger group relative block w-full rounded-lg overflow-hidden t-shadow text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQtQK8LbmBqqHwqb7pNEwrJXTNvltdu2DFfwVs2UWGD9ZqRQBuCUd3HDN758DIHodNf4mMkp96w2nQV2lm8pQtS9Lzm_vtf_HmrNTYtzkDQKxw9HlNJw1xbnrC-snAKFf45Wc4dpgHMURvh4eHW960mr1IU_HaXCRFR5W1FQ3Oz3JDYrYYpreb1w_mgiuktBmVFfQ2DvhYCc22mJm4zEanHt_lpsgGRsG9H9Djh5JxGt9UgA1bDhyR3Q" alt="Morning skincare facial oil ritual" loading="lazy" class="w-full h-auto object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-gutter-md">
+              <span class="font-body text-body-sm text-on-primary">Morning Glow · Skincare</span>
+            </div>
+          </button>
+
+          <button type="button" data-lightbox="../../images/dress_evening.jpg" data-caption="Deep burgundy bias-cut satin slip dress, Autumn/Winter salon" class="lightbox-trigger group relative block w-full rounded-lg overflow-hidden t-shadow text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwhSYoOWdUzdOWJcIxDYdn6gU9SkasDVr_PXK0LtgxI45E3fBzKwzfQkD2jbxDYkK8WB-DJWktOTZTA2BXJLUEgvJn_KLfsJbnw21vRjvUzuSmejxqQA8bskn4tX3Le75We8T2_DYiHFnFZZ2urp6XyBDcihUaypi51ZMp3YR2Oe7J0MB5tnTSApd6eXxScEHTdtbkHL4Bsk2w9J3AsG3bV1JHwvmT9DJdaAerPLRXbgeUPpv8Aw" alt="Burgundy satin slip dress" loading="lazy" class="w-full h-auto object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-gutter-md">
+              <span class="font-body text-body-sm text-on-primary">Evening Satin · Couture</span>
+            </div>
+          </button>
+
+          <button type="button" data-lightbox="../../images/skincare_serum.jpg" data-caption="Hyaluronic botanical serum &amp; rose quartz gua sha on travertine" class="lightbox-trigger group relative block w-full rounded-lg overflow-hidden t-shadow text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcDhRo-z6rsM5kdwXcXcIVx86x53pH8nnO1axNHsORi6yWm7AcW_eF7JwJnwUSLHwh7vTGBQa1cZvrWmbZgMo5TIWL674ndlZxbTJHgHeNo7D3qozhuivQDFTLoLPPVe8oHNnU1hN6n12mCVZifwESXXjaRP3UeF27YapKmYEgUBCv-I1HGu5g_VkexshnwKsrX0W8aQN9yvWbzCEQaUDIR-eLUBQ_C0ZOyBUO0GclQN1J55Nv-DAp" alt="Botanical serum and rose quartz" loading="lazy" class="w-full h-auto object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-gutter-md">
+              <span class="font-body text-body-sm text-on-primary">Cellular Serum · Apothecary</span>
+            </div>
+          </button>
+
+          <button type="button" data-lightbox="../../images/accessories_bag.jpg" data-caption="Hand-stitched cognac calfskin handbag on architectural plinth" class="lightbox-trigger group relative block w-full rounded-lg overflow-hidden t-shadow text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBneeiBBBRljVGoZDJK7ZrJmEvM-8ovME12OgHIutnpGd5lKgQRW398z19qubC-Ake4lmd270whYwCzgesP7U3eqKr2QsjJkfg24aaCGrSxpzQS6TLmK3juNhkVvS6kFrfKmCTu9zzxglLon6DhzDupyORv6UAru-EKhgvzKMRW2GwTzvVsQp_ZJQ0zcqabZcmuM61Jq0caUGu1jQ9YOoqI-WRNuUfYgjJ7bA--_tYA4DRcIiGNZIusFw" alt="Sculptural cognac leather handbag" loading="lazy" class="w-full h-auto object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-gutter-md">
+              <span class="font-body text-body-sm text-on-primary">Florentine Calfskin · Bags</span>
+            </div>
+          </button>
+
+          <button type="button" data-lightbox="../../images/intro_atelier_fashion.jpg" data-caption="Draped champagne silk on dress form in Rue de l’Université atelier" class="lightbox-trigger group relative block w-full rounded-lg overflow-hidden t-shadow text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHfkLB0028BG2An7TFXyBE4RGmFNnKE0kC9vn_OJtVRDyMXI5fXhwn8vRdBcfWRSQ-fO9hP_QUTPohM10Ke21pxzEJkseaEQENXFozPyMucCw4nU6qdCqQrB9i1I3WodrZMKUBqDeGT1sT49ENkK5Tlw5bTRRvwq3EMaIsz7ovbuLYtYgABiAAbZODGRJskSkowl7GzpcXQb1KuAy0JkBvD2eTOa0t0rqO4c_F7rK01vmzjDBOxRcWfnrFnK3b7w" alt="Parisian couture dressmaking atelier" loading="lazy" class="w-full h-auto object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            <div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-gutter-md">
+              <span class="font-body text-body-sm text-on-primary">Paris Salon · Atelier</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 09 – CINEMATIC VIDEO EXPERIENCE
+         ========================================================= -->
+    <section id="cinema" class="relative min-h-[540px] md:min-h-[640px] flex items-center justify-center overflow-hidden">
+      <img id="cinema-visual" src="https://lh3.googleusercontent.com/aida/ALJJyrAhLedIBfhTI78f6P3LsyhzGmh7WNELsYYfqBaUGa8sJyp4eNex1OhIAllBZ_uq11FwLbqYaU5Hb1Oo1qq4TbhQ4lT0cPT9cpTRlVR742tKcMLclN-N7RhpvUM4AySA8PlLmkadXJU3b3zJiGfewaTNwLfIovQa4_pfDzrG3xmL_4jqbFdjcKIXh2KCqxiIpWiudY5b2zwSZ4pooyCuS66g9VZIQtqwhOcWTAu8P94OAz--qKnrOTLeLLh6pgqN" alt="Woman in cream silk dress walking through sunlit olive grove" loading="lazy" class="absolute inset-0 w-full h-full object-cover video-playing">
+      <div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/75 to-on-surface/75"></div>
+
+      <div class="relative z-10 max-w-4xl mx-auto px-gutter-md text-center text-on-primary flex flex-col items-center gap-gutter-lg">
+        <span class="font-label text-label-sm uppercase tracking-widest opacity-95">Short Film · 03:42</span>
+        <h2 class="font-headline text-display-lg-mobile md:text-display-xl text-balance">
+          Silk in Golden Light: The Solstice Campaign
+        </h2>
+        <p class="font-body text-body-lg opacity-95 max-w-xl">
+          Shot on 16mm across Provence and Lake Como, following bias-cut silk gowns and botanical beauty rituals from dawn to dusk.
+        </p>
+
+        <!-- Video Controls -->
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+          <button id="video-play-toggle" type="button" class="inline-flex items-center gap-gutter-sm rounded-full t-primary-btn px-gutter-xl py-gutter-md font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5">
+            <span id="video-play-icon" class="material-symbols-outlined">pause</span>
+            <span id="video-play-label">Pause Film</span>
+          </button>
+          <a href="#experiences" class="inline-flex items-center gap-gutter-sm rounded-full bg-on-surface/75 backdrop-blur-md border border-on-primary/40 text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg hover:bg-on-surface/90">
+            <span>Explore Salon Experiences</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 10 – BRAND PHILOSOPHY & HIGHLIGHTS
+         ========================================================= -->
+    <section id="philosophy" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <span class="font-label text-label-sm uppercase t-primary-text">07 · Values &amp; Vision</span>
+          <blockquote class="font-headline text-display-md-mobile md:text-display-md text-balance">
+            “True elegance is effortless. It lives in the drape of pure mulberry silk, the calm of a botanical serum, and unhurried craft.”
+          </blockquote>
+          <p class="font-body text-body-md t-muted">
+            Every Maison Véra dress and skincare formula is created in small numbered batches. We partner exclusively with heritage Como silk mills, Florentine tanneries, and organic botanical laboratories.
+          </p>
+
+          <!-- Animated Highlights / Stats -->
+          <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t t-border">
+            <div>
+              <div class="font-headline text-display-md-mobile md:text-display-md t-primary-text tabular-nums">14</div>
+              <div class="font-body text-body-sm t-muted">Ateliers Worldwide</div>
+            </div>
+            <div>
+              <div class="font-headline text-display-md-mobile md:text-display-md t-primary-text tabular-nums">98%</div>
+              <div class="font-body text-body-sm t-muted">Botanical &amp; Natural</div>
+            </div>
+            <div>
+              <div class="font-headline text-display-md-mobile md:text-display-md t-primary-text tabular-nums">42</div>
+              <div class="font-body text-body-sm t-muted">Master Artisans</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 grid grid-cols-2 gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwhSYoOWdUzdOWJcIxDYdn6gU9SkasDVr_PXK0LtgxI45E3fBzKwzfQkD2jbxDYkK8WB-DJWktOTZTA2BXJLUEgvJn_KLfsJbnw21vRjvUzuSmejxqQA8bskn4tX3Le75We8T2_DYiHFnFZZ2urp6XyBDcihUaypi51ZMp3YR2Oe7J0MB5tnTSApd6eXxScEHTdtbkHL4Bsk2w9J3AsG3bV1JHwvmT9DJdaAerPLRXbgeUPpv8Aw" alt="Burgundy satin slip dress" loading="lazy" class="rounded-lg h-72 w-full object-cover object-top t-shadow mt-gutter-xl">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPxK4iKPQUNUDEnQzMiEMu9fOl2-mtFya4oDSJKRb6v5Bbn8Dpfjz-uH4ha62TOEjptoCeCdVIUC7SOD5kbmLMu-IiTjNbWHpDyHm0omph7zudQ2dve-cr6aSNdnsFNMacyXM05hl2ODrhRX-Vbbjd29NM4ur0_NqRi19NuGZA-2-azPtvyMOudhz3ke-Dd6h4MD_Ek9gWSlbcVbVdyC0WltQhKMAGhId5Z6HYEUC2WaKpGjMVZBo" alt="Camellia barrier cream jar" loading="lazy" class="rounded-lg h-72 w-full object-cover t-shadow">
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 11 – LIFESTYLE EXPERIENCES (Interactive Selector)
+         ========================================================= -->
+    <section id="experiences" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl t-surface-low">
+      <div class="max-w-7xl mx-auto">
+        <div class="mb-gutter-xl">
+          <span class="font-label text-label-sm uppercase t-primary-text">08 · Private Invitations</span>
+          <h2 class="font-headline text-display-lg-mobile md:text-display-lg mt-gutter-xs">Lifestyle Experiences</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+          <!-- Experience List (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-sm" role="tablist" aria-label="Lifestyle experiences">
+            <button type="button" data-exp="0" aria-selected="true" class="exp-tab text-left rounded-lg p-gutter-lg t-surface t-border border t-shadow transition-all">
+              <span class="font-label text-label-sm uppercase t-primary-text">Couture Fittings</span>
+              <h3 class="font-headline text-headline-md mt-gutter-xs">Paris Private Dress Salon</h3>
+            </button>
+            <button type="button" data-exp="1" aria-selected="false" class="exp-tab text-left rounded-lg p-gutter-lg border border-transparent hover:t-surface transition-all">
+              <span class="font-label text-label-sm uppercase t-muted">Skincare Atelier</span>
+              <h3 class="font-headline text-headline-md mt-gutter-xs">Bespoke Facial &amp; Gua Sha Suite</h3>
+            </button>
+            <button type="button" data-exp="2" aria-selected="false" class="exp-tab text-left rounded-lg p-gutter-lg border border-transparent hover:t-surface transition-all">
+              <span class="font-label text-label-sm uppercase t-muted">Seasonal Preview</span>
+              <h3 class="font-headline text-headline-md mt-gutter-xs">Solstice Silk Capsule Preview</h3>
+            </button>
+            <button type="button" data-exp="3" aria-selected="false" class="exp-tab text-left rounded-lg p-gutter-lg border border-transparent hover:t-surface transition-all">
+              <span class="font-label text-label-sm uppercase t-muted">Masterclasses</span>
+              <h3 class="font-headline text-headline-md mt-gutter-xs">Botanical Formulation Workshop</h3>
+            </button>
+          </div>
+
+          <!-- Active Experience Preview (7 cols) -->
+          <div class="lg:col-span-7 rounded-xl overflow-hidden t-surface t-border border t-shadow flex flex-col">
+            <div class="h-72 md:h-96 overflow-hidden">
+              <img id="exp-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDHfkLB0028BG2An7TFXyBE4RGmFNnKE0kC9vn_OJtVRDyMXI5fXhwn8vRdBcfWRSQ-fO9hP_QUTPohM10Ke21pxzEJkseaEQENXFozPyMucCw4nU6qdCqQrB9i1I3WodrZMKUBqDeGT1sT49ENkK5Tlw5bTRRvwq3EMaIsz7ovbuLYtYgABiAAbZODGRJskSkowl7GzpcXQb1KuAy0JkBvD2eTOa0t0rqO4c_F7rK01vmzjDBOxRcWfnrFnK3b7w" alt="Paris Private Dress Salon" class="w-full h-full object-cover transition-opacity duration-300">
+            </div>
+            <div class="p-gutter-xl flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md flex-1">
+              <div>
+                <span id="exp-preview-meta" class="font-label text-label-sm uppercase t-accent-text">By Appointment · Rue de l’Université</span>
+                <h3 id="exp-preview-title" class="font-headline text-headline-lg mt-gutter-xs">Paris Private Dress Salon</h3>
+                <p id="exp-preview-desc" class="font-body text-body-md t-muted mt-gutter-xs max-w-lg">
+                  One-on-one tailoring and silk gown fittings with our head seamstresses in our sunlit Parisian salon.
+                </p>
+              </div>
+              <a href="#contact" class="shrink-0 rounded-full t-primary-btn px-gutter-xl py-gutter-md font-label text-label-lg">
+                Reserve Place
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 12 – FEATURED PRODUCTS / RECOMMENDATIONS
+         ========================================================= -->
+    <section id="products" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+        <div>
+          <span class="font-label text-label-sm uppercase t-primary-text">09 · Curated Wardrobe &amp; Apothecary</span>
+          <h2 class="font-headline text-display-lg-mobile md:text-display-lg mt-gutter-xs">Featured Recommendations</h2>
+        </div>
+        <span id="bag-status" class="font-label text-label-sm uppercase t-accent-text tabular-nums">Curated Bag: 0 items</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+        <!-- Product 1 -->
+        <article class="group rounded-lg t-surface t-border border p-gutter-md flex flex-col justify-between gap-gutter-md t-shadow">
+          <div>
+            <div class="aspect-square rounded-md overflow-hidden mb-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5_RQbZX46Lpf9sGWYEfezD4VHcZrG0lPZNKae6x9x032AdrEBk5KHYjgaF0EzQINkOfiUHDiXHRPABoT7kt2OQ7NvWse_Y4AqkmhoYHDCRDDl2rqtapXQRfBkAkvlFNWw1UbdZ9kRE51h_Ip_1JoE6BfkEjhBe3lBEcAAWyX9RpOpgFHvLF_eZycxWB9VqE8b9_89Tx_nDJkLPP8U7xRzsij90A4w8Vv2Nyw95w0AwcpA2SSX70G2Wg" alt="Pleated Silk Midi Dress" loading="lazy" class="w-full h-full object-cover object-top transition-transform duration-media-zoom group-hover:scale-105">
+            </div>
+            <span class="font-label text-label-sm uppercase t-muted">Dresses &amp; Couture</span>
+            <h3 class="font-headline text-headline-md mt-gutter-xs">Pleated Silk Midi Dress</h3>
+            <p class="font-body text-body-sm t-muted mt-gutter-xs">Architectural ivory mulberry silk.</p>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t t-border">
+            <span class="font-body text-body-lg tabular-nums">€480</span>
+            <button type="button" data-product="Pleated Silk Midi Dress" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-gutter-xs font-label text-label-lg">Add to Bag</button>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="group rounded-lg t-surface t-border border p-gutter-md flex flex-col justify-between gap-gutter-md t-shadow">
+          <div>
+            <div class="aspect-square rounded-md overflow-hidden mb-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwhSYoOWdUzdOWJcIxDYdn6gU9SkasDVr_PXK0LtgxI45E3fBzKwzfQkD2jbxDYkK8WB-DJWktOTZTA2BXJLUEgvJn_KLfsJbnw21vRjvUzuSmejxqQA8bskn4tX3Le75We8T2_DYiHFnFZZ2urp6XyBDcihUaypi51ZMp3YR2Oe7J0MB5tnTSApd6eXxScEHTdtbkHL4Bsk2w9J3AsG3bV1JHwvmT9DJdaAerPLRXbgeUPpv8Aw" alt="Burgundy Satin Slip Dress" loading="lazy" class="w-full h-full object-cover object-top transition-transform duration-media-zoom group-hover:scale-105">
+            </div>
+            <span class="font-label text-label-sm uppercase t-muted">Eveningwear</span>
+            <h3 class="font-headline text-headline-md mt-gutter-xs">Burgundy Satin Slip Dress</h3>
+            <p class="font-body text-body-sm t-muted mt-gutter-xs">Bias-cut heavy Italian silk satin.</p>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t t-border">
+            <span class="font-body text-body-lg tabular-nums">€420</span>
+            <button type="button" data-product="Burgundy Satin Slip Dress" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-gutter-xs font-label text-label-lg">Add to Bag</button>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="group rounded-lg t-surface t-border border p-gutter-md flex flex-col justify-between gap-gutter-md t-shadow">
+          <div>
+            <div class="aspect-square rounded-md overflow-hidden mb-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcDhRo-z6rsM5kdwXcXcIVx86x53pH8nnO1axNHsORi6yWm7AcW_eF7JwJnwUSLHwh7vTGBQa1cZvrWmbZgMo5TIWL674ndlZxbTJHgHeNo7D3qozhuivQDFTLoLPPVe8oHNnU1hN6n12mCVZifwESXXjaRP3UeF27YapKmYEgUBCv-I1HGu5g_VkexshnwKsrX0W8aQN9yvWbzCEQaUDIR-eLUBQ_C0ZOyBUO0GclQN1J55Nv-DAp" alt="Hyaluronic Botanical Serum" loading="lazy" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            </div>
+            <span class="font-label text-label-sm uppercase t-muted">Skincare &amp; Beauty</span>
+            <h3 class="font-headline text-headline-md mt-gutter-xs">Hyaluronic Botanical Serum</h3>
+            <p class="font-body text-body-sm t-muted mt-gutter-xs">Cold-pressed camellia &amp; peptides, 30ml.</p>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t t-border">
+            <span class="font-body text-body-lg tabular-nums">€145</span>
+            <button type="button" data-product="Hyaluronic Botanical Serum" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-gutter-xs font-label text-label-lg">Add to Bag</button>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="group rounded-lg t-surface t-border border p-gutter-md flex flex-col justify-between gap-gutter-md t-shadow">
+          <div>
+            <div class="aspect-square rounded-md overflow-hidden mb-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPxK4iKPQUNUDEnQzMiEMu9fOl2-mtFya4oDSJKRb6v5Bbn8Dpfjz-uH4ha62TOEjptoCeCdVIUC7SOD5kbmLMu-IiTjNbWHpDyHm0omph7zudQ2dve-cr6aSNdnsFNMacyXM05hl2ODrhRX-Vbbjd29NM4ur0_NqRi19NuGZA-2-azPtvyMOudhz3ke-Dd6h4MD_Ek9gWSlbcVbVdyC0WltQhKMAGhId5Z6HYEUC2WaKpGjMVZBo" alt="Camellia Barrier Cream" loading="lazy" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+            </div>
+            <span class="font-label text-label-sm uppercase t-muted">Skincare &amp; Beauty</span>
+            <h3 class="font-headline text-headline-md mt-gutter-xs">Camellia Barrier Cream</h3>
+            <p class="font-body text-body-sm t-muted mt-gutter-xs">Restorative ceramide night balm, 50ml.</p>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t t-border">
+            <span class="font-body text-body-lg tabular-nums">€120</span>
+            <button type="button" data-product="Camellia Barrier Cream" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-gutter-xs font-label text-label-lg">Add to Bag</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 13 – TESTIMONIALS / COMMUNITY (Carousel)
+         ========================================================= -->
+    <section id="community" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl t-surface-low">
+      <div class="max-w-5xl mx-auto text-center">
+        <span class="font-label text-label-sm uppercase t-primary-text">10 · Community Voices</span>
+        <h2 class="font-headline text-display-lg-mobile md:text-display-lg mt-gutter-xs mb-gutter-xl">Words from Our Patrons</h2>
+
+        <div class="rounded-xl t-surface t-border border p-gutter-xl md:p-12 t-shadow">
+          <div class="flex justify-center gap-1 t-primary-text mb-gutter-md" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined">star</span>
+            <span class="material-symbols-outlined">star</span>
+            <span class="material-symbols-outlined">star</span>
+            <span class="material-symbols-outlined">star</span>
+            <span class="material-symbols-outlined">star</span>
+          </div>
+          <p id="testimonial-quote" class="font-headline text-headline-md md:text-headline-lg text-balance mb-gutter-xl">
+            “The bias-cut silk dress drapes like liquid light, and the botanical serum transformed my evening skincare ritual.”
+          </p>
+          <div class="flex items-center justify-center gap-gutter-md">
+            <img id="testimonial-avatar" src="https://lh3.googleusercontent.com/aida/ALJJyrAXyCnYfGbZMMKpHeDrsywxxhGn0q1E41K6LkqUzTis-Cw4e24raEoVAD-bvFBFBzH7GMjTgrlnnlU4Kl5SDnQGnoPM-3YOhI9cEeobItvMpVZ9kYCmGF420c-ttaDmY0Hbq0kFXLwTKjTA3wQSivIrNpbHYC04jdF86bWSLYQW5Jsm4DR33mFHmOBbwcmLZRibKCvIr1JKHNIFrFQr9l1t-xG54ednCOzo0msehlKVmtX1Rkg" alt="Elena Vance" class="w-14 h-14 rounded-full object-cover">
+            <div class="text-left">
+              <div id="testimonial-name" class="font-headline text-headline-sm">Elena Vance</div>
+              <div id="testimonial-role" class="font-body text-body-sm t-muted">Fashion Editor · Zurich</div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-center gap-gutter-md mt-gutter-xl">
+            <button id="test-prev" type="button" aria-label="Previous testimonial" class="w-10 h-10 rounded-full border t-border flex items-center justify-center hover:opacity-75">
+              <span class="material-symbols-outlined">west</span>
+            </button>
+            <button id="test-next" type="button" aria-label="Next testimonial" class="w-10 h-10 rounded-full border t-border flex items-center justify-center hover:opacity-75">
+              <span class="material-symbols-outlined">east</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 14 – SOCIAL MEDIA EXPERIENCE
+         ========================================================= -->
+    <section id="social" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div>
+          <span class="font-label text-label-sm uppercase t-primary-text">11 · @maisonvera.atelier</span>
+          <h2 class="font-headline text-display-md-mobile md:text-display-md mt-gutter-xs">Daily Visual Dispatches</h2>
+        </div>
+        <a href="#newsletter" class="inline-flex items-center gap-gutter-xs rounded-full border t-border t-surface px-gutter-lg py-gutter-sm font-label text-label-lg hover:opacity-80">
+          <span>Follow @maisonvera</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+        <a href="#gallery" class="group relative aspect-square rounded-lg overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7he4gzOoU-EQpXhJO1j3wxc5zXcvZ0kABwYt9eCKtoGPZnRQ1_lnriMotBi3S5wfK-7FdwIVxTTzyui4DMSBMRL8PtsEQ2s_fN7WoBgh6VYcXsrDUlO7xM9B6nmCKkVuDCWX32DRTvBxYo4L3vIYktczJ8HFtu3YxEGwZBxRRBTyXViq3HaVbTedye3YjYynLrolT5CHYgNcl69DmH7sVVqbtxpTXkcF6o64ZCmFoN13nO924" alt="Terracotta silk dress on sunlit terrace" loading="lazy" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+          <div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-on-primary font-label text-label-sm">♡ 2.4k</div>
+        </a>
+        <a href="#gallery" class="group relative aspect-square rounded-lg overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcDhRo-z6rsM5kdwXcXcIVx86x53pH8nnO1axNHsORi6yWm7AcW_eF7JwJnwUSLHwh7vTGBQa1cZvrWmbZgMo5TIWL674ndlZxbTJHgHeNo7D3qozhuivQDFTLoLPPVe8oHNnU1hN6n12mCVZifwESXXjaRP3UeF27YapKmYEgUBCv-I1HGu5g_VkexshnwKsrX0W8aQN9yvWbzCEQaUDIR-eLUBQ_C0ZOyBUO0GclQN1J55Nv-DAp" alt="Hyaluronic botanical serum" loading="lazy" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+          <div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-on-primary font-label text-label-sm">♡ 1.9k</div>
+        </a>
+        <a href="#gallery" class="group relative aspect-square rounded-lg overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwhSYoOWdUzdOWJcIxDYdn6gU9SkasDVr_PXK0LtgxI45E3fBzKwzfQkD2jbxDYkK8WB-DJWktOTZTA2BXJLUEgvJn_KLfsJbnw21vRjvUzuSmejxqQA8bskn4tX3Le75We8T2_DYiHFnFZZ2urp6XyBDcihUaypi51ZMp3YR2Oe7J0MB5tnTSApd6eXxScEHTdtbkHL4Bsk2w9J3AsG3bV1JHwvmT9DJdaAerPLRXbgeUPpv8Aw" alt="Burgundy satin slip dress" loading="lazy" class="w-full h-full object-cover object-top transition-transform duration-media-zoom group-hover:scale-105">
+          <div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-on-primary font-label text-label-sm">♡ 3.1k</div>
+        </a>
+        <a href="#gallery" class="group relative aspect-square rounded-lg overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBneeiBBBRljVGoZDJK7ZrJmEvM-8ovME12OgHIutnpGd5lKgQRW398z19qubC-Ake4lmd270whYwCzgesP7U3eqKr2QsjJkfg24aaCGrSxpzQS6TLmK3juNhkVvS6kFrfKmCTu9zzxglLon6DhzDupyORv6UAru-EKhgvzKMRW2GwTzvVsQp_ZJQ0zcqabZcmuM61Jq0caUGu1jQ9YOoqI-WRNuUfYgjJ7bA--_tYA4DRcIiGNZIusFw" alt="Sculpted cognac leather handbag" loading="lazy" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105">
+          <div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-on-primary font-label text-label-sm">♡ 4.2k</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 15 – NEWSLETTER SUBSCRIPTION
+         ========================================================= -->
+    <section id="newsletter" class="py-section px-gutter-md lg:px-gutter-xl">
+      <div class="max-w-5xl mx-auto rounded-xl t-surface-high p-gutter-xl md:p-14 text-center t-shadow relative overflow-hidden">
+        <span class="font-label text-label-sm uppercase t-primary-text">12 · Private Dispatch</span>
+        <h2 class="font-headline text-display-lg-mobile md:text-display-lg mt-gutter-xs mb-gutter-sm">Receive the Fortnightly Journal</h2>
+        <p class="font-body text-body-md t-muted max-w-lg mx-auto mb-gutter-xl">
+          Early access to limited-edition silk dress capsules, botanical skincare launches, and private salon fittings.
+        </p>
+
+        <form id="newsletter-form" class="max-w-md mx-auto flex flex-col sm:flex-row gap-gutter-sm" novalidate>
+          <input id="newsletter-email" type="email" placeholder="you@domain.com" required aria-label="Email address for newsletter" class="flex-1 rounded-full border t-border t-surface px-gutter-lg py-gutter-md font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <button type="submit" class="rounded-full t-primary-btn px-gutter-xl py-gutter-md font-label text-label-lg shrink-0">
+            Subscribe
+          </button>
+        </form>
+        <p id="newsletter-feedback" class="font-body text-body-sm mt-gutter-md t-muted">
+          No noise, ever. Unsubscribe with a single click.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCENE 16 – CONTACT AND LOCATION
+         ========================================================= -->
+    <section id="contact" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Info & Salons -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <span class="font-label text-label-sm uppercase t-primary-text">13 · Concierge &amp; Salons</span>
+          <h2 class="font-headline text-display-lg-mobile md:text-display-lg">Visit or Inquire</h2>
+          <p class="font-body text-body-md t-muted">
+            Private appointments for bespoke dress fittings, personalized skincare consultations, and seasonal trunk shows.
+          </p>
+
+          <div class="flex flex-col gap-gutter-md pt-gutter-sm">
+            <div class="rounded-lg t-surface t-border border p-gutter-lg">
+              <div class="font-label text-label-sm uppercase t-accent-text">Paris Flagship</div>
+              <div class="font-headline text-headline-sm mt-gutter-xs">18 Rue de l’Université, 75007 Paris</div>
+              <div class="font-body text-body-sm t-muted mt-gutter-xs tabular-nums">+33 1 42 68 55 00 · concierge@maisonvera.com</div>
+            </div>
+            <div class="rounded-lg t-surface t-border border p-gutter-lg">
+              <div class="font-label text-label-sm uppercase t-accent-text">Milan Gallery</div>
+              <div class="font-headline text-headline-sm mt-gutter-xs">Via Solferino 24, 20121 Milano</div>
+              <div class="font-body text-body-sm t-muted mt-gutter-xs tabular-nums">+39 02 657 8890 · milano@maisonvera.com</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="lg:col-span-7 rounded-xl t-surface t-border border p-gutter-xl t-shadow">
+          <form id="contact-form" class="flex flex-col gap-gutter-md" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg">Full name</span>
+                <input id="contact-name" type="text" placeholder="Camille Laurent" required class="rounded-md border t-border t-bg px-gutter-md py-gutter-md font-body text-body-md">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg">Email</span>
+                <input id="contact-email" type="email" placeholder="camille@domain.com" required class="rounded-md border t-border t-bg px-gutter-md py-gutter-md font-body text-body-md">
+              </label>
+            </div>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg">Subject</span>
+              <select id="contact-subject" class="rounded-md border t-border t-bg px-gutter-md py-gutter-md font-body text-body-md">
+                <option value="salon">Private Dress Fitting</option>
+                <option value="skincare">Bespoke Skincare Consultation</option>
+                <option value="capsule">Seasonal Capsule Pre-Order</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg">Message</span>
+              <textarea id="contact-message" rows="4" placeholder="Share your preferred dates or sizing details..." required class="rounded-md border t-border t-bg px-gutter-md py-gutter-md font-body text-body-md"></textarea>
+            </label>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-xs">
+              <span id="contact-feedback" class="font-body text-body-sm t-muted">Replies within 24 hours.</span>
+              <button type="submit" class="rounded-full t-primary-btn px-gutter-xl py-gutter-md font-label text-label-lg">
+                Send Inquiry
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       SCENE 17 – PREMIUM FOOTER
+       ========================================================= -->
+  <footer class="t-inverse py-section px-gutter-md lg:px-gutter-xl">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-section border-b border-on-primary/15">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <div class="font-headline text-display-md-mobile md:text-display-md">MAISON VÉRA</div>
+          <p class="font-body text-body-md opacity-80 max-w-sm">
+            An international luxury lifestyle house dedicated to silk dresses, botanical skincare, and Florentine leathercraft.
+          </p>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase opacity-60">Navigation</span>
+          <a href="#home" class="font-body text-body-sm opacity-85 hover:opacity-100">Home</a>
+          <a href="#about" class="font-body text-body-sm opacity-85 hover:opacity-100">About</a>
+          <a href="#collections" class="font-body text-body-sm opacity-85 hover:opacity-100">Collections</a>
+          <a href="#stories" class="font-body text-body-sm opacity-85 hover:opacity-100">Stories</a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase opacity-60">Categories</span>
+          <a href="#lifestyle" class="font-body text-body-sm opacity-85 hover:opacity-100">Dresses &amp; Silk</a>
+          <a href="#lifestyle" class="font-body text-body-sm opacity-85 hover:opacity-100">Skincare &amp; Serums</a>
+          <a href="#lifestyle" class="font-body text-body-sm opacity-85 hover:opacity-100">Leather &amp; Bags</a>
+          <a href="#lifestyle" class="font-body text-body-sm opacity-85 hover:opacity-100">Wellness &amp; Rituals</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase opacity-60">Connect</span>
+          <a href="#newsletter" class="font-body text-body-sm opacity-85 hover:opacity-100">Newsletter Dispatch</a>
+          <a href="#contact" class="font-body text-body-sm opacity-85 hover:opacity-100">Private Concierge</a>
+          <a href="#social" class="font-body text-body-sm opacity-85 hover:opacity-100">Instagram · Pinterest</a>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md font-body text-body-sm opacity-70">
+        <span>© 2026 Maison Véra. All rights reserved.</span>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#contact" class="hover:opacity-100">Privacy Policy</a>
+          <a href="#contact" class="hover:opacity-100">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODALS: LIGHTBOX & STORY READER
+       ========================================================= -->
+  <div id="lightbox-modal" hidden class="fixed inset-0 z-50 bg-on-surface/90 backdrop-blur-md flex items-center justify-center p-gutter-md">
+    <button id="lightbox-close" type="button" aria-label="Close lightbox" class="absolute top-gutter-lg right-gutter-lg w-11 h-11 rounded-full bg-surface-container-lowest/15 text-on-primary flex items-center justify-center hover:bg-surface-container-lowest/25">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+    <div class="max-w-4xl w-full flex flex-col items-center gap-gutter-md">
+      <img id="lightbox-img" src alt class="max-h-[768px] w-auto rounded-lg object-contain" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+      <p id="lightbox-caption" class="font-body text-body-md text-on-primary text-center"></p>
+    </div>
+  </div>
+
+  <div id="story-modal" hidden class="fixed inset-0 z-50 bg-on-surface/75 backdrop-blur-sm flex items-center justify-center p-gutter-md">
+    <div class="max-w-2xl w-full rounded-xl t-surface t-border border p-gutter-xl t-shadow relative max-h-[870px] overflow-y-auto" data-stitch-vh="max-h-[870px]===max-h-[85vh]">
+      <button id="story-close" type="button" aria-label="Close story" class="absolute top-gutter-lg right-gutter-lg w-10 h-10 rounded-full border t-border flex items-center justify-center">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <span id="story-modal-cat" class="font-label text-label-sm uppercase t-primary-text"></span>
+      <h3 id="story-modal-title" class="font-headline text-headline-lg mt-gutter-xs mb-gutter-md pr-10"></h3>
+      <p id="story-modal-body" class="font-body text-body-lg t-muted leading-relaxed"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       INTERACTIVE CONTROLLER SCRIPT
+       ========================================================= -->
+  <script data-stitch-original-script="c9950b32fc7d040b===../../images/intro_atelier_fashion.jpg|||233d9a2a29bfd487===../../images/skincare_ritual.jpg|||6627cc9733b5b115===../../images/dress_evening.jpg|||16d0b2f3eca708e3===../../images/skincare_serum.jpg|||bf3dc853e728d0a9===../../images/avatar_elena.jpg|||bf431227418bacd3===../../images/avatar_marcus.jpg">
+    (function () {
+      // 1. 10-Theme System
+      const themes = [
+        { id: 'warm-earth', name: 'Warm Earth', p: '#994525', a: '#526350' },
+        { id: 'luxury', name: 'Luxury', p: '#6B1D2F', a: '#B38E4C' },
+        { id: 'modern-corporate', name: 'Corporate', p: '#1B365D', a: '#C85A17' },
+        { id: 'nature', name: 'Nature', p: '#234B35', a: '#A85766' },
+        { id: 'minimal', name: 'Minimal', p: '#141414', a: '#6E675F' },
+        { id: 'ocean', name: 'Ocean', p: '#0D5C63', a: '#C7523A' },
+        { id: 'creative', name: 'Creative', p: '#5A2D82', a: '#A67500' },
+        { id: 'soft-luxury', name: 'Soft Luxury', p: '#5C4033', a: '#A36368' },
+        { id: 'fresh', name: 'Fresh', p: '#1B6B56', a: '#2B2D2F' },
+        { id: 'elegant', name: 'Elegant', p: '#4D5933', a: '#8C7751' }
+      ];
+
+      const themeListEl = document.getElementById('theme-list');
+      const themeToggleBtn = document.getElementById('theme-toggle-btn');
+      const themePopover = document.getElementById('theme-popover');
+      const activeThemeLabel = document.getElementById('active-theme-label');
+
+      function applyTheme(id) {
+        const found = themes.find(t => t.id === id) || themes[0];
+        document.documentElement.setAttribute('data-theme', found.id);
+        if (activeThemeLabel) activeThemeLabel.textContent = found.name;
+        try { localStorage.setItem('maison_vera_theme', found.id); } catch (e) {}
+        document.querySelectorAll('.theme-option-btn').forEach(btn => {
+          btn.setAttribute('aria-pressed', btn.dataset.themeId === found.id ? 'true' : 'false');
+          btn.style.borderColor = btn.dataset.themeId === found.id ? 'var(--t-primary)' : 'var(--t-border)';
+        });
+      }
+
+      themes.forEach(t => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.dataset.themeId = t.id;
+        btn.className = 'theme-option-btn flex items-center gap-2 rounded-md border p-2 text-left text-body-sm transition-colors hover:opacity-85';
+        btn.innerHTML = `<span class="flex shrink-0"><span class="w-3.5 h-3.5 rounded-full" style="background:${t.p}"></span><span class="w-3.5 h-3.5 rounded-full -ml-1 border border-white" style="background:${t.a}"></span></span><span class="truncate">${t.name}</span>`;
+        btn.addEventListener('click', () => {
+          applyTheme(t.id);
+          themePopover.hidden = true;
+          themeToggleBtn.setAttribute('aria-expanded', 'false');
+        });
+        themeListEl.appendChild(btn);
+      });
+
+      try {
+        const saved = localStorage.getItem('maison_vera_theme');
+        if (saved) applyTheme(saved);
+        else applyTheme('warm-earth');
+      } catch (e) { applyTheme('warm-earth'); }
+
+      themeToggleBtn.addEventListener('click', () => {
+        const next = !themePopover.hidden;
+        themePopover.hidden = next;
+        themeToggleBtn.setAttribute('aria-expanded', String(!next));
+      });
+      document.getElementById('close-theme-popover').addEventListener('click', () => {
+        themePopover.hidden = true;
+        themeToggleBtn.setAttribute('aria-expanded', 'false');
+      });
+
+      // 2. Scroll Progress & Sticky Glass Navbar
+      const progressBar = document.getElementById('scroll-progress');
+      const navbarShell = document.getElementById('navbar-shell');
+      const navbarBrand = document.getElementById('navbar-brand');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      function onScroll() {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = docHeight > 0 ? Math.min(1, scrollTop / docHeight) : 0;
+        progressBar.style.transform = `scaleX(${ratio})`;
+
+        if (scrollTop > 48) {
+          navbarShell.classList.add('t-glass', 't-border', 'border', 't-shadow');
+          navbarBrand.classList.remove('text-on-primary');
+          navLinks.forEach(l => {
+            l.classList.remove('text-on-primary/90', 'hover:text-on-primary');
+          });
+        } else {
+          navbarShell.classList.remove('t-glass', 't-border', 'border', 't-shadow');
+          navbarBrand.classList.add('text-on-primary');
+          navLinks.forEach(l => {
+            l.classList.add('text-on-primary/90', 'hover:text-on-primary');
+          });
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // 3. Mobile Menu
+      const mobileOverlay = document.getElementById('mobile-menu-overlay');
+      document.getElementById('mobile-menu-open').addEventListener('click', () => { mobileOverlay.hidden = false; });
+      document.getElementById('mobile-menu-close').addEventListener('click', () => { mobileOverlay.hidden = true; });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => { mobileOverlay.hidden = true; });
+      });
+
+      // 4. Scroll Reveal Observer
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) entry.target.classList.add('is-visible');
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+
+      // 5. Collections Horizontal Scroll
+      const track = document.getElementById('collections-track');
+      document.getElementById('col-prev').addEventListener('click', () => track.scrollBy({ left: -520, behavior: 'smooth' }));
+      document.getElementById('col-next').addEventListener('click', () => track.scrollBy({ left: 520, behavior: 'smooth' }));
+
+      // 6. Trending Category Filter
+      document.querySelectorAll('.trending-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter;
+          document.querySelectorAll('.trending-filter-btn').forEach(b => {
+            const active = b === btn;
+            b.setAttribute('aria-pressed', String(active));
+            b.classList.toggle('t-primary-btn', active);
+            b.classList.toggle('t-surface', !active);
+            b.classList.toggle('t-border', !active);
+            b.classList.toggle('border', !active);
+          });
+          document.querySelectorAll('.trending-card').forEach(card => {
+            card.hidden = filter !== 'all' && card.dataset.category !== filter;
+          });
+        });
+      });
+
+      // 7. Editorial Story Modal
+      const stories = {
+        kyoto: { cat: 'Couture & Drape · 7 min read', title: 'The Architecture of Bias-Cut Silk: Inside Our Paris Salon', body: 'In our Rue de l’Université atelier, head patternmakers drape liquid mulberry satin directly on the form at a 45-degree bias. Rather than relying on rigid boning, each seam follows natural movement, creating evening dresses that feel weightless from dusk until midnight.' },
+        puglia: { cat: 'Skincare Lab · 5 min read', title: 'Cold-Pressed Camellia & Barrier Repair', body: 'Harvested in late autumn and cold-pressed below 28°C, our white camellia seed oil retains delicate fatty acids and polyphenols. Paired with triple-weight hyaluronic acid, it restores the skin’s lipid barrier overnight without heaviness.' },
+        normandy: { cat: 'Leathercraft · 4 min read', title: 'Saddle Stitch & Patina: Florence Tannery Notes', body: 'Using vegetable tannins drawn from chestnut and mimosa bark, our Florentine artisans hand-finish every calfskin tote with waxed linen thread—ensuring the leather deepens into a warm amber patina over years of daily wear.' },
+        engadin: { cat: 'Evening Rituals · 6 min read', title: 'The Five-Minute Facial Gua Sha & Oil Ritual', body: 'Warm three drops of botanical elixir between the palms, then glide a chilled rose quartz stone upward along the jawline and cheekbones to release tension and awaken morning radiance.' }
+      };
+      const storyModal = document.getElementById('story-modal');
+      document.querySelectorAll('.read-story-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const s = stories[btn.dataset.story];
+          if (!s) return;
+          document.getElementById('story-modal-cat').textContent = s.cat;
+          document.getElementById('story-modal-title').textContent = s.title;
+          document.getElementById('story-modal-body').textContent = s.body;
+          storyModal.hidden = false;
+        });
+      });
+      document.getElementById('story-close').addEventListener('click', () => { storyModal.hidden = true; });
+
+      // 8. Lightbox
+      const lightbox = document.getElementById('lightbox-modal');
+      document.querySelectorAll('.lightbox-trigger').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById('lightbox-img').src = btn.dataset.lightbox;
+          document.getElementById('lightbox-caption').textContent = btn.dataset.caption;
+          lightbox.hidden = false;
+        });
+      });
+      document.getElementById('lightbox-close').addEventListener('click', () => { lightbox.hidden = true; });
+
+      // 9. Cinematic Video Play/Pause
+      const cinemaVisual = document.getElementById('cinema-visual');
+      const playToggle = document.getElementById('video-play-toggle');
+      let isPlaying = true;
+      playToggle.addEventListener('click', () => {
+        isPlaying = !isPlaying;
+        cinemaVisual.classList.toggle('video-paused', !isPlaying);
+        document.getElementById('video-play-icon').textContent = isPlaying ? 'pause' : 'play_arrow';
+        document.getElementById('video-play-label').textContent = isPlaying ? 'Pause Film' : 'Play Film';
+      });
+
+      // 10. Experiences Interactive Selector
+      const experiencesData = [
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrDHfkLB0028BG2An7TFXyBE4RGmFNnKE0kC9vn_OJtVRDyMXI5fXhwn8vRdBcfWRSQ-fO9hP_QUTPohM10Ke21pxzEJkseaEQENXFozPyMucCw4nU6qdCqQrB9i1I3WodrZMKUBqDeGT1sT49ENkK5Tlw5bTRRvwq3EMaIsz7ovbuLYtYgABiAAbZODGRJskSkowl7GzpcXQb1KuAy0JkBvD2eTOa0t0rqO4c_F7rK01vmzjDBOxRcWfnrFnK3b7w', meta: 'By Appointment · Rue de l’Université', title: 'Paris Private Dress Salon', desc: 'One-on-one tailoring and silk gown fittings with our head seamstresses in our sunlit Parisian salon.' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBQtQK8LbmBqqHwqb7pNEwrJXTNvltdu2DFfwVs2UWGD9ZqRQBuCUd3HDN758DIHodNf4mMkp96w2nQV2lm8pQtS9Lzm_vtf_HmrNTYtzkDQKxw9HlNJw1xbnrC-snAKFf45Wc4dpgHMURvh4eHW960mr1IU_HaXCRFR5W1FQ3Oz3JDYrYYpreb1w_mgiuktBmVFfQ2DvhYCc22mJm4zEanHt_lpsgGRsG9H9Djh5JxGt9UgA1bDhyR3Q', meta: '60 Minutes · Private Suite', title: 'Bespoke Facial & Gua Sha Suite', desc: 'Lymphatic sculpting, cold-pressed camellia infusions, and personalized barrier-repair regimens.' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBwhSYoOWdUzdOWJcIxDYdn6gU9SkasDVr_PXK0LtgxI45E3fBzKwzfQkD2jbxDYkK8WB-DJWktOTZTA2BXJLUEgvJn_KLfsJbnw21vRjvUzuSmejxqQA8bskn4tX3Le75We8T2_DYiHFnFZZ2urp6XyBDcihUaypi51ZMp3YR2Oe7J0MB5tnTSApd6eXxScEHTdtbkHL4Bsk2w9J3AsG3bV1JHwvmT9DJdaAerPLRXbgeUPpv8Aw', meta: 'Seasonal Preview · Paris & Milan', title: 'Solstice Silk Capsule Preview', desc: 'Private viewing of our upcoming bias-cut evening dresses and cashmere coats before public release.' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrCcDhRo-z6rsM5kdwXcXcIVx86x53pH8nnO1axNHsORi6yWm7AcW_eF7JwJnwUSLHwh7vTGBQa1cZvrWmbZgMo5TIWL674ndlZxbTJHgHeNo7D3qozhuivQDFTLoLPPVe8oHNnU1hN6n12mCVZifwESXXjaRP3UeF27YapKmYEgUBCv-I1HGu5g_VkexshnwKsrX0W8aQN9yvWbzCEQaUDIR-eLUBQ_C0ZOyBUO0GclQN1J55Nv-DAp', meta: 'Small Group · 8 Guests Max', title: 'Botanical Formulation Workshop', desc: 'Blend your own custom botanical facial oil alongside our Milanese apothecary chemists.' }
+      ];
+      document.querySelectorAll('.exp-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          const item = experiencesData[Number(tab.dataset.exp)];
+          document.querySelectorAll('.exp-tab').forEach(t => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.classList.toggle('t-surface', active);
+            t.classList.toggle('t-border', active);
+            t.classList.toggle('t-shadow', active);
+            t.classList.toggle('border-transparent', !active);
+          });
+          document.getElementById('exp-preview-img').src = item.img;
+          document.getElementById('exp-preview-meta').textContent = item.meta;
+          document.getElementById('exp-preview-title').textContent = item.title;
+          document.getElementById('exp-preview-desc').textContent = item.desc;
+        });
+      });
+
+      // 11. Bag Counter
+      let bagCount = 0;
+      const bagStatus = document.getElementById('bag-status');
+      document.querySelectorAll('.add-bag-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          bagCount += 1;
+          bagStatus.textContent = `Curated Bag: ${bagCount} item${bagCount === 1 ? '' : 's'}`;
+          btn.textContent = 'Added ✓';
+          setTimeout(() => { btn.textContent = 'Add to Bag'; }, 1200);
+        });
+      });
+
+      // 12. Testimonials Carousel
+      const testimonials = [
+        { quote: '“The bias-cut silk dress drapes like liquid light, and the botanical serum transformed my evening skincare ritual.”', name: 'Elena Vance', role: 'Fashion Editor · Zurich', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrAXyCnYfGbZMMKpHeDrsywxxhGn0q1E41K6LkqUzTis-Cw4e24raEoVAD-bvFBFBzH7GMjTgrlnnlU4Kl5SDnQGnoPM-3YOhI9cEeobItvMpVZ9kYCmGF420c-ttaDmY0Hbq0kFXLwTKjTA3wQSivIrNpbHYC04jdF86bWSLYQW5Jsm4DR33mFHmOBbwcmLZRibKCvIr1JKHNIFrFQr9l1t-xG54ednCOzo0msehlKVmtX1Rkg' },
+        { quote: '“Rarely does a fashion house balance couture tailoring with such clean, restorative skincare formulations.”', name: 'Marcus Lindqvist', role: 'Creative Director · Stockholm', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrAWGVYis3-Q-LFQMJ4NmQPqv0JCehb_0Qke-v_qTwVIsK5eVhUmyPwxjM4FrywqJwjQPWMYKXBoYfi7B4sLiJwQFEocyJv1Uru1NL7K8GixzQ10fuLItWPN_gkPHQZlyaOiVPJ5e-lgyAijAWtp36W0TEYY49DvstF5ZrL5JMYgrqvOwk32p5m9VriNh-8-m8Q4HIlXsrTqGCCOGXm-2Ob8vsjzc5mzWrrtX53iG3NKBlPTMSCTzA' }
+      ];
+      let testIdx = 0;
+      function renderTestimonial() {
+        const t = testimonials[testIdx];
+        document.getElementById('testimonial-quote').textContent = t.quote;
+        document.getElementById('testimonial-name').textContent = t.name;
+        document.getElementById('testimonial-role').textContent = t.role;
+        document.getElementById('testimonial-avatar').src = t.avatar;
+      }
+      document.getElementById('test-prev').addEventListener('click', () => {
+        testIdx = (testIdx - 1 + testimonials.length) % testimonials.length;
+        renderTestimonial();
+      });
+      document.getElementById('test-next').addEventListener('click', () => {
+        testIdx = (testIdx + 1) % testimonials.length;
+        renderTestimonial();
+      });
+
+      // 13. Newsletter & Contact Form Validation
+      document.getElementById('newsletter-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = document.getElementById('newsletter-email').value.trim();
+        const fb = document.getElementById('newsletter-feedback');
+        if (!email || !email.includes('@')) {
+          fb.textContent = 'Please enter a valid email address.';
+          return;
+        }
+        fb.textContent = 'Thank you. Your fortnightly dispatch subscription is confirmed.';
+        e.target.reset();
+      });
+
+      document.getElementById('contact-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const msg = document.getElementById('contact-message').value.trim();
+        const fb = document.getElementById('contact-feedback');
+        if (!name || !email.includes('@') || !msg) {
+          fb.textContent = 'Please complete your name, valid email, and message.';
+          return;
+        }
+        fb.textContent = `Thank you, ${name}. Our Paris concierge will respond within 24 hours.`;
+        e.target.reset();
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth" data-theme="doha">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyFab — Modern Gulf Lifestyle | سكاي فاب</title>
+  <meta name="description" content="SkyFab: abayas, kaftans, thobes, oud and lifestyle pieces for Qatar and the GCC.">
+  <meta property="og:title" content="SkyFab — Modern Gulf Lifestyle">
+  <meta property="og:image" content="assets/img/dunes.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>try{var d=document.documentElement,t=localStorage.getItem('skyfab_theme');if(t)d.dataset.theme=t;if((new URLSearchParams(location.search).get('lang')||localStorage.getItem('skyfab_lang'))==='ar'){d.lang='ar';d.dir='rtl'}}catch(e){}</script>
+</head>
+<body class="t-bg font-body antialiased">
+  <div id="scroll-progress" class="fixed top-0 inset-x-0 h-1 z-50 t-primary-btn origin-left" style="transform:scaleX(0)"></div>
+
+  <header class="fixed top-0 inset-x-0 z-40 px-gutter-md lg:px-gutter-xl py-gutter-md">
+    <div id="navbar-shell" class="max-w-7xl mx-auto flex items-center justify-between rounded-full px-gutter-md py-2 transition-all">
+      <a href="#home" class="flex items-center gap-2 font-bold text-headline-sm" dir="ltr"><img src="assets/img/favicon.svg" alt="" class="w-8 h-8">SKYFAB <span class="font-normal t-muted hidden sm:inline" lang="ar">سكاي فاب</span></a>
+      <nav aria-label="Primary" class="hidden lg:flex gap-gutter-xl text-label-lg"><a class="hover:opacity-60" href="#collections" data-ar="المجموعات">Collections</a><a class="hover:opacity-60" href="#beyond" data-ar="أسلوب الحياة">Lifestyle</a><a class="hover:opacity-60" href="#shop" data-ar="المتجر">Shop</a><a class="hover:opacity-60" href="#seasons" data-ar="المواسم">Seasons</a><a class="hover:opacity-60" href="#contact" data-ar="اتصل بنا">Contact</a></nav>
+      <div class="flex items-center gap-2">
+        <button id="lang-toggle" type="button" class="h-11 px-gutter-md rounded-full border t-border t-surface text-label-lg font-semibold" aria-label="Switch language / تغيير اللغة">عربي</button>
+        <button id="bag-open" type="button" aria-label="Open bag" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full border t-border t-surface"><span class="material-symbols-outlined text-headline-sm" aria-hidden="true">shopping_bag</span><span id="bag-count" hidden class="absolute -top-1 -end-1 min-w-5 h-5 px-1 rounded-full t-primary-btn text-[11px] leading-5"></span></button>
+        <button id="menu-open" type="button" aria-label="Open menu" class="w-11 h-11 rounded-full bg-on-surface text-on-primary inline-flex items-center justify-center"><span class="material-symbols-outlined " aria-hidden="true">menu</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div id="menu" hidden class="fixed inset-0 z-50 t-bg flex flex-col justify-between p-gutter-xl overflow-y-auto">
+    <div class="flex items-center justify-between"><a href="#home" class="flex items-center gap-2 font-bold text-headline-sm" dir="ltr"><img src="assets/img/favicon.svg" alt="" class="w-8 h-8">SKYFAB <span class="font-normal t-muted hidden sm:inline" lang="ar">سكاي فاب</span></a><button type="button" data-close aria-label="Close menu" class="w-11 h-11 rounded-full border t-border flex items-center justify-center"><span class="material-symbols-outlined " aria-hidden="true">close</span></button></div>
+    <nav aria-label="Menu" class="flex flex-col gap-gutter-md my-gutter-xl"><a class="menu-link text-display-md-mobile md:text-display-md w-fit hover:opacity-60" href="#collections" data-ar="المجموعات">Collections</a><a class="menu-link text-display-md-mobile md:text-display-md w-fit hover:opacity-60" href="#beyond" data-ar="أسلوب الحياة">Lifestyle</a><a class="menu-link text-display-md-mobile md:text-display-md w-fit hover:opacity-60" href="#shop" data-ar="المتجر">Shop</a><a class="menu-link text-display-md-mobile md:text-display-md w-fit hover:opacity-60" href="#seasons" data-ar="المواسم">Seasons</a><a class="menu-link text-display-md-mobile md:text-display-md w-fit hover:opacity-60" href="#contact" data-ar="اتصل بنا">Contact</a></nav>
+    <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-lg border-t t-border"><span class="eyebrow" data-ar="الألوان">Palette</span><div id="theme-list" class="flex flex-wrap gap-2"></div></div>
+  </div>
+
+  <main class="overflow-x-clip">
+    <section id="home" class="relative min-h-screen pt-36 flex flex-col items-center text-center overflow-hidden">
+      <div class="relative z-10 px-gutter-md flex flex-col items-center gap-gutter-md">
+        <span class="eyebrow" data-ar="التوصيل الآن إلى جميع دول الخليج">Now delivering across the GCC</span>
+        <h1 class="hero-title text-display-xl font-semibold max-w-5xl" data-split data-ar="أناقة من قلب الخليج">Elegance Rooted in Heritage</h1>
+        <p class="text-body-lg t-muted max-w-xl" data-ar="عبايات وقفاطين وأثواب وعود، لحياة خليجية معاصرة.">Abayas, kaftans, thobes and oud for modern life in the Gulf.</p>
+        <a href="#shop" class="pill w-fit"><span data-ar="تسوّق المجموعة">Shop the collection</span><i><span class="material-symbols-outlined flip text-body-lg" aria-hidden="true">arrow_outward</span></i></a>
+      </div>
+      <div class="relative flex-1 w-full min-h-[380px] -mt-6 overflow-hidden">
+        <img id="hero-img" src="assets/img/dunes.jpg" alt="A lone walker on a desert dune ridge" fetchpriority="high" class="hero-photo absolute inset-0 w-full h-full object-cover">
+      </div>
+    </section>
+
+    <section class="band pattern py-section lg:py-section-lg">
+      <div class="relative px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-xl mb-section">
+          <p class="text-headline-md md:text-headline-lg"><span class="block" data-ar="صُنع بعناية.">Crafted with care.</span><span class="block" data-ar="يُلبس بفخر.">Worn with pride.</span><span class="block" data-ar="صُمم للخليج.">Made for the Gulf.</span></p>
+          <a href="#shop" class="flex flex-col items-end gap-2"><span class="text-display-lg-mobile md:text-display-lg font-light tracking-[0.2em]" dir="ltr">SKYFAB</span><span class="material-symbols-outlined flip text-display-md" aria-hidden="true">trending_flat</span></a>
+        </div>
+        <div class="orbit"><a href="#women" class="float"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">checkroom</span><span data-ar="العبايات">Abayas</span></a><a href="#women" class="float"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">styler</span><span data-ar="القفاطين">Kaftans</span></a><a href="#men" class="float"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">apparel</span><span data-ar="الأثواب">Thobes</span></a><a href="#beyond" class="float"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">water_drop</span><span data-ar="العود">Oud</span></a><a href="#beyond" class="float"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">local_fire_department</span><span data-ar="البخور">Bakhoor</span></a><a href="#beyond" class="float"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">spa</span><span data-ar="العناية">Skincare</span></a><a href="#beyond" class="float"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">shopping_bag</span><span data-ar="الجلود">Leather</span></a></div>
+      </div>
+    </section>
+
+    <section id="collections" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-gutter-xl pb-section border-b t-border">
+        <div class=""><span class="eyebrow" data-ar="المجموعات">Collections</span><h2 class="text-display-lg-mobile md:text-display-lg mt-gutter-sm"><span class="block" data-split data-ar="متجذّرون في الأصالة.">Rooted in Tradition.</span><span class="block two-tone" data-split data-ar="مصمّمون لليوم.">Designed for Today.</span></h2></div>
+        <div class="flex flex-col gap-gutter-md"><p class="text-body-md t-muted max-w-md" data-ar="مجموعتان وحكاية واحدة: قطع يومية وقطع للمناسبات، للنساء والرجال.">Two collections, one story: everyday and occasion pieces for women and men.</p>
+          <ul class="num-list"><li><a href="#women"><b class="t-primary-text me-4">01</b><span data-ar="أزياء النساء">Women’s Wear</span></a></li><li><a href="#men"><b class="t-primary-text me-4">02</b><span data-ar="أزياء الرجال">Men’s Wear</span></a></li></ul>
+        </div>
+      </div>
+
+      <div id="women" class="grid lg:grid-cols-2 gap-gutter-xl lg:gap-section items-center py-section">
+        <div class="flex flex-col gap-gutter-lg reveal-on-scroll">
+          <span class="eyebrow">01 — <span data-ar="النساء">Women</span></span>
+          <h3 class="text-display-md-mobile md:text-display-md" data-ar="العبايات والقفاطين">Abayas &amp; Kaftans</h3>
+          <p class="text-body-md t-muted max-w-md" data-ar="أقمشة خفيفة تناسب الأجواء الدافئة، مع تفاصيل مستوحاة من التراث.">Light fabrics that suit warm weather, with details drawn from regional craft.</p>
+          <ul class="num-list"><li><span data-ar="عبايات يومية">Everyday abayas</span><span class="t-muted">01</span></li><li><span data-ar="قفاطين المناسبات">Occasion kaftans</span><span class="t-muted">02</span></li><li><span data-ar="الحجاب والشيلة">Hijabs and shaylas</span><span class="t-muted">03</span></li><li><span data-ar="تفصيل حسب المقاس">Made to measure</span><span class="t-muted">04</span></li></ul>
+          <a href="#shop" class="pill w-fit"><span data-ar="تسوّقي الآن">Explore women</span><i><span class="material-symbols-outlined flip text-body-lg" aria-hidden="true">arrow_outward</span></i></a>
+        </div>
+        <img src="assets/img/abaya.jpg" alt="Black and blush open abaya" class="arch w-full max-w-md mx-auto aspect-[3/4] object-cover t-shadow reveal-on-scroll">
+      </div>
+
+      <div id="men" class="grid lg:grid-cols-12 items-center gap-y-gutter-lg">
+        <img src="assets/img/thobe-men.jpg" alt="Man in a white kandura" class="leaf lg:col-span-7 lg:row-start-1 lg:col-start-1 w-full h-[460px] object-cover object-top reveal-on-scroll">
+        <div class="relative lg:col-span-6 lg:col-start-7 lg:row-start-1 lg:mt-section rounded-lg t-glass t-shadow p-gutter-xl flex flex-col gap-gutter-lg reveal-on-scroll">
+          <span class="eyebrow">02 — <span data-ar="الرجال">Men</span></span>
+          <h3 class="text-display-md-mobile md:text-display-md" data-ar="الأثواب والكندورة">Thobes &amp; Kanduras</h3>
+          <ul class="num-list"><li><span data-ar="أثواب كلاسيكية">Classic thobes</span><span class="t-muted">01</span></li><li><span data-ar="كندورة يومية">Everyday kanduras</span><span class="t-muted">02</span></li><li><span data-ar="الغترة والشماغ">Ghutra and shemagh</span><span class="t-muted">03</span></li><li><span data-ar="التفصيل بموعد">Tailoring by appointment</span><span class="t-muted">04</span></li></ul>
+          <a href="#shop" class="pill w-fit"><span data-ar="تسوّق الآن">Explore men</span><i><span class="material-symbols-outlined flip text-body-lg" aria-hidden="true">arrow_outward</span></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="beyond" class="py-section lg:py-section-lg t-surface-low">
+      <div class="px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class=""><span class="eyebrow" data-ar="أسلوب الحياة">Lifestyle</span><h2 class="text-display-lg-mobile md:text-display-lg mt-gutter-sm"><span class="block" data-split data-ar="أبعد من">Beyond</span><span class="block two-tone" data-split data-ar="خزانة الملابس">the Wardrobe</span></h2></div>
+          <div class="flex-1 min-w-40 h-px t-surface-high overflow-hidden mb-gutter-md"><div id="slide-bar" class="h-full w-1/6 t-primary-btn"></div></div>
+          <div class="flex gap-2"><button id="slide-prev" type="button" aria-label="Previous" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full border t-border t-surface"><span class="material-symbols-outlined flip" aria-hidden="true">west</span></button><button id="slide-next" type="button" aria-label="Next" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full border t-border t-surface"><span class="material-symbols-outlined flip" aria-hidden="true">east</span></button></div>
+        </div>
+        <div id="slider" class="flex gap-gutter-lg overflow-x-auto no-scrollbar snap-x snap-mandatory py-gutter-md">
+          <article data-card="flat" class="snap-start shrink-0 w-[78%] sm:w-[340px] flex flex-col gap-gutter-md rounded-lg">
+            <div class="relative h-96 rounded-lg overflow-hidden"><img src="assets/img/oud.jpg" alt="Oud & Attar" class="w-full h-full object-cover"><span class="absolute top-gutter-md start-gutter-md rounded-full bg-surface-container-lowest/90 text-on-surface px-gutter-md py-1 text-label-sm uppercase"><b class="t-primary-text">01</b> <span data-ar="العود والعطور">Oud & Attar</span></span></div>
+            <div class="px-1 pb-2"><h3 class="text-headline-md" data-ar="العود والعطور">Oud & Attar</h3><p class="text-body-md t-muted mt-gutter-xs" data-ar="زيوت مركّزة في عبوات صغيرة.">Concentrated oils in small bottles.</p></div>
+          </article>
+          <article data-card="flat" class="snap-start shrink-0 w-[78%] sm:w-[340px] flex flex-col gap-gutter-md rounded-lg">
+            <div class="relative h-96 rounded-lg overflow-hidden"><img src="assets/img/bakhoor.jpg" alt="Bakhoor" class="w-full h-full object-cover"><span class="absolute top-gutter-md start-gutter-md rounded-full bg-surface-container-lowest/90 text-on-surface px-gutter-md py-1 text-label-sm uppercase"><b class="t-primary-text">02</b> <span data-ar="البخور">Bakhoor</span></span></div>
+            <div class="px-1 pb-2"><h3 class="text-headline-md" data-ar="البخور">Bakhoor</h3><p class="text-body-md t-muted mt-gutter-xs" data-ar="بخور للمجلس والمنزل.">Incense for the majlis and the home.</p></div>
+          </article>
+          <article data-card="flat" class="snap-start shrink-0 w-[78%] sm:w-[340px] flex flex-col gap-gutter-md rounded-lg">
+            <div class="relative h-96 rounded-lg overflow-hidden"><img src="assets/img/serum.jpg" alt="Skincare" class="w-full h-full object-cover"><span class="absolute top-gutter-md start-gutter-md rounded-full bg-surface-container-lowest/90 text-on-surface px-gutter-md py-1 text-label-sm uppercase"><b class="t-primary-text">03</b> <span data-ar="العناية بالبشرة">Skincare</span></span></div>
+            <div class="px-1 pb-2"><h3 class="text-headline-md" data-ar="العناية بالبشرة">Skincare</h3><p class="text-body-md t-muted mt-gutter-xs" data-ar="طبقات خفيفة تناسب المناخ الحار.">Light layers made for a warm climate.</p></div>
+          </article>
+          <article data-card="flat" class="snap-start shrink-0 w-[78%] sm:w-[340px] flex flex-col gap-gutter-md rounded-lg">
+            <div class="relative h-96 rounded-lg overflow-hidden"><img src="assets/img/bag.jpg" alt="Leather" class="w-full h-full object-cover"><span class="absolute top-gutter-md start-gutter-md rounded-full bg-surface-container-lowest/90 text-on-surface px-gutter-md py-1 text-label-sm uppercase"><b class="t-primary-text">04</b> <span data-ar="الجلديات">Leather</span></span></div>
+            <div class="px-1 pb-2"><h3 class="text-headline-md" data-ar="الجلديات">Leather</h3><p class="text-body-md t-muted mt-gutter-xs" data-ar="حقائب من الجلد الطبيعي.">Totes and bags in natural leather.</p></div>
+          </article>
+          <article data-card="flat" class="snap-start shrink-0 w-[78%] sm:w-[340px] flex flex-col gap-gutter-md rounded-lg">
+            <div class="relative h-96 rounded-lg overflow-hidden"><img src="assets/img/dates.jpg" alt="Gifting" class="w-full h-full object-cover"><span class="absolute top-gutter-md start-gutter-md rounded-full bg-surface-container-lowest/90 text-on-surface px-gutter-md py-1 text-label-sm uppercase"><b class="t-primary-text">05</b> <span data-ar="الهدايا">Gifting</span></span></div>
+            <div class="px-1 pb-2"><h3 class="text-headline-md" data-ar="الهدايا">Gifting</h3><p class="text-body-md t-muted mt-gutter-xs" data-ar="أطقم التمر والقهوة لضيوفك.">Dates and coffee sets for your guests.</p></div>
+          </article>
+          <article data-card="flat" class="snap-start shrink-0 w-[78%] sm:w-[340px] flex flex-col gap-gutter-md rounded-lg">
+            <div class="relative h-96 rounded-lg overflow-hidden"><img src="assets/img/home.jpg" alt="Home" class="w-full h-full object-cover"><span class="absolute top-gutter-md start-gutter-md rounded-full bg-surface-container-lowest/90 text-on-surface px-gutter-md py-1 text-label-sm uppercase"><b class="t-primary-text">06</b> <span data-ar="المنزل">Home</span></span></div>
+            <div class="px-1 pb-2"><h3 class="text-headline-md" data-ar="المنزل">Home</h3><p class="text-body-md t-muted mt-gutter-xs" data-ar="مفروشات ومنسوجات منزلية.">Linen and soft furnishings.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="flex flex-wrap items-end justify-between gap-gutter-lg mb-gutter-xl">
+        <div class=""><span class="eyebrow" data-ar="المتجر">Shop</span><h2 class="text-display-lg-mobile md:text-display-lg mt-gutter-sm"><span class="block" data-split data-ar="قطع">Pieces People</span><span class="block two-tone" data-split data-ar="تعود إليها دائماً">Come Back For</span></h2></div>
+        <div class="flex flex-wrap gap-2"><button type="button" data-filter="all" aria-pressed="true" class="chip rounded-full border t-border px-gutter-lg py-2 text-label-lg" data-ar="الكل">All</button><button type="button" data-filter="women" aria-pressed="false" class="chip rounded-full border t-border px-gutter-lg py-2 text-label-lg" data-ar="نساء">Women</button><button type="button" data-filter="men" aria-pressed="false" class="chip rounded-full border t-border px-gutter-lg py-2 text-label-lg" data-ar="رجال">Men</button><button type="button" data-filter="fragrance" aria-pressed="false" class="chip rounded-full border t-border px-gutter-lg py-2 text-label-lg" data-ar="العطور">Fragrance</button></div>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <article data-card data-category="women" class="product rounded-lg t-surface t-border border p-3 flex flex-col gap-gutter-md t-shadow">
+            <div class="aspect-[4/5] rounded-md overflow-hidden"><img src="assets/img/abaya.jpg" alt="Pearl-Trim Open Abaya" class="w-full h-full object-cover"></div>
+            <h3 class="text-headline-sm px-1" data-ar="عباية مفتوحة بحواف مطرّزة">Pearl-Trim Open Abaya</h3>
+            <div class="mt-auto flex flex-wrap items-center justify-between gap-2 px-1 pb-1">
+              <span class="price font-semibold tabular-nums" data-qar="650">QAR 650</span>
+              <button type="button" data-id="abaya" data-name="Pearl-Trim Open Abaya" data-name-ar="عباية مفتوحة بحواف مطرّزة" data-price="650" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-2 text-label-lg" data-ar="أضف للحقيبة">Add to Bag</button>
+            </div>
+          </article>
+          <article data-card data-category="women" class="product rounded-lg t-surface t-border border p-3 flex flex-col gap-gutter-md t-shadow">
+            <div class="aspect-[4/5] rounded-md overflow-hidden"><img src="assets/img/abaya-classic.jpg" alt="Heritage Embroidered Abaya" class="w-full h-full object-cover"></div>
+            <h3 class="text-headline-sm px-1" data-ar="عباية تراثية مطرّزة">Heritage Embroidered Abaya</h3>
+            <div class="mt-auto flex flex-wrap items-center justify-between gap-2 px-1 pb-1">
+              <span class="price font-semibold tabular-nums" data-qar="720">QAR 720</span>
+              <button type="button" data-id="abaya-classic" data-name="Heritage Embroidered Abaya" data-name-ar="عباية تراثية مطرّزة" data-price="720" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-2 text-label-lg" data-ar="أضف للحقيبة">Add to Bag</button>
+            </div>
+          </article>
+          <article data-card data-category="women" class="product rounded-lg t-surface t-border border p-3 flex flex-col gap-gutter-md t-shadow">
+            <div class="aspect-[4/5] rounded-md overflow-hidden"><img src="assets/img/kaftan.jpg" alt="Occasion Kaftan" class="w-full h-full object-cover"></div>
+            <h3 class="text-headline-sm px-1" data-ar="قفطان المناسبات">Occasion Kaftan</h3>
+            <div class="mt-auto flex flex-wrap items-center justify-between gap-2 px-1 pb-1">
+              <span class="price font-semibold tabular-nums" data-qar="890">QAR 890</span>
+              <button type="button" data-id="kaftan" data-name="Occasion Kaftan" data-name-ar="قفطان المناسبات" data-price="890" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-2 text-label-lg" data-ar="أضف للحقيبة">Add to Bag</button>
+            </div>
+          </article>
+          <article data-card data-category="men" class="product rounded-lg t-surface t-border border p-3 flex flex-col gap-gutter-md t-shadow">
+            <div class="aspect-[4/5] rounded-md overflow-hidden"><img src="assets/img/thobe.jpg" alt="Classic White Thobe" class="w-full h-full object-cover"></div>
+            <h3 class="text-headline-sm px-1" data-ar="ثوب أبيض كلاسيكي">Classic White Thobe</h3>
+            <div class="mt-auto flex flex-wrap items-center justify-between gap-2 px-1 pb-1">
+              <span class="price font-semibold tabular-nums" data-qar="420">QAR 420</span>
+              <button type="button" data-id="thobe" data-name="Classic White Thobe" data-name-ar="ثوب أبيض كلاسيكي" data-price="420" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-2 text-label-lg" data-ar="أضف للحقيبة">Add to Bag</button>
+            </div>
+          </article>
+          <article data-card data-category="fragrance" class="product rounded-lg t-surface t-border border p-3 flex flex-col gap-gutter-md t-shadow">
+            <div class="aspect-[4/5] rounded-md overflow-hidden"><img src="assets/img/oud.jpg" alt="Signature Oud Oil, 12ml" class="w-full h-full object-cover"></div>
+            <h3 class="text-headline-sm px-1" data-ar="دهن العود، ١٢ مل">Signature Oud Oil, 12ml</h3>
+            <div class="mt-auto flex flex-wrap items-center justify-between gap-2 px-1 pb-1">
+              <span class="price font-semibold tabular-nums" data-qar="380">QAR 380</span>
+              <button type="button" data-id="oud" data-name="Signature Oud Oil, 12ml" data-name-ar="دهن العود، ١٢ مل" data-price="380" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-2 text-label-lg" data-ar="أضف للحقيبة">Add to Bag</button>
+            </div>
+          </article>
+          <article data-card data-category="fragrance" class="product rounded-lg t-surface t-border border p-3 flex flex-col gap-gutter-md t-shadow">
+            <div class="aspect-[4/5] rounded-md overflow-hidden"><img src="assets/img/bakhoor.jpg" alt="Majlis Bakhoor Set" class="w-full h-full object-cover"></div>
+            <h3 class="text-headline-sm px-1" data-ar="طقم بخور المجلس">Majlis Bakhoor Set</h3>
+            <div class="mt-auto flex flex-wrap items-center justify-between gap-2 px-1 pb-1">
+              <span class="price font-semibold tabular-nums" data-qar="240">QAR 240</span>
+              <button type="button" data-id="bakhoor" data-name="Majlis Bakhoor Set" data-name-ar="طقم بخور المجلس" data-price="240" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-2 text-label-lg" data-ar="أضف للحقيبة">Add to Bag</button>
+            </div>
+          </article>
+          <article data-card data-category="women" class="product rounded-lg t-surface t-border border p-3 flex flex-col gap-gutter-md t-shadow">
+            <div class="aspect-[4/5] rounded-md overflow-hidden"><img src="assets/img/hijab.jpg" alt="Sand Silk Hijab" class="w-full h-full object-cover"></div>
+            <h3 class="text-headline-sm px-1" data-ar="حجاب حرير رملي">Sand Silk Hijab</h3>
+            <div class="mt-auto flex flex-wrap items-center justify-between gap-2 px-1 pb-1">
+              <span class="price font-semibold tabular-nums" data-qar="160">QAR 160</span>
+              <button type="button" data-id="hijab" data-name="Sand Silk Hijab" data-name-ar="حجاب حرير رملي" data-price="160" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-2 text-label-lg" data-ar="أضف للحقيبة">Add to Bag</button>
+            </div>
+          </article>
+          <article data-card data-category="men" class="product rounded-lg t-surface t-border border p-3 flex flex-col gap-gutter-md t-shadow">
+            <div class="aspect-[4/5] rounded-md overflow-hidden"><img src="assets/img/thobe-men.jpg" alt="Everyday Kandura" class="w-full h-full object-cover"></div>
+            <h3 class="text-headline-sm px-1" data-ar="كندورة يومية">Everyday Kandura</h3>
+            <div class="mt-auto flex flex-wrap items-center justify-between gap-2 px-1 pb-1">
+              <span class="price font-semibold tabular-nums" data-qar="390">QAR 390</span>
+              <button type="button" data-id="thobe-men" data-name="Everyday Kandura" data-name-ar="كندورة يومية" data-price="390" class="add-bag-btn rounded-full t-primary-btn px-gutter-md py-2 text-label-lg" data-ar="أضف للحقيبة">Add to Bag</button>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section class="px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="relative rounded-xl overflow-hidden h-80 md:h-[460px] reveal-on-scroll">
+        <img src="assets/img/doha.jpg" alt="Doha skyline" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 to-transparent"></div>
+        <p class="absolute bottom-0 start-0 p-gutter-xl text-on-primary text-headline-lg-mobile md:text-headline-lg max-w-2xl" data-ar="رسالتنا أن نقدّم تراث الخليج بروح معاصرة.">Our mission is to carry Gulf heritage into everyday modern life.</p>
+      </div>
+    </section>
+
+    <section class="py-section lg:py-section-lg px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="text-center"><span class="eyebrow" data-ar="قيمنا">Our Values</span><h2 class="text-display-lg-mobile md:text-display-lg mt-gutter-sm"><span class="block" data-split data-ar="القيم التي">The Values That</span><span class="block two-tone" data-split data-ar="تميّزنا">Define Us</span></h2></div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg mt-gutter-xl">
+          <article data-card class="rounded-lg t-surface-low p-gutter-xl flex flex-col gap-gutter-md">
+            <span class="text-[56px] leading-tight t-primary-text" lang="ar">كرم</span>
+            <h3 class="text-headline-md" data-ar="الكرم">Generosity</h3>
+            <p class="text-body-md t-muted" data-ar="الضيافة أساس تغليفنا وتوصيلنا وردّنا عليك.">Hospitality shapes how we pack, deliver and answer you.</p>
+          </article>
+          <article data-card class="rounded-lg t-surface-low p-gutter-xl flex flex-col gap-gutter-md">
+            <span class="text-[56px] leading-tight t-primary-text" lang="ar">إتقان</span>
+            <h3 class="text-headline-md" data-ar="الإتقان">Craft</h3>
+            <p class="text-body-md t-muted" data-ar="نفحص كل قطعة قبل أن تغادرنا.">Finishing is checked piece by piece before it leaves us.</p>
+          </article>
+          <article data-card class="rounded-lg t-surface-low p-gutter-xl flex flex-col gap-gutter-md">
+            <span class="text-[56px] leading-tight t-primary-text" lang="ar">حياء</span>
+            <h3 class="text-headline-md" data-ar="الحياء">Modesty</h3>
+            <p class="text-body-md t-muted" data-ar="تصاميم تجمع الأناقة والاحتشام.">Silhouettes designed to feel graceful and covered.</p>
+          </article>
+          <article data-card class="rounded-lg t-surface-low p-gutter-xl flex flex-col gap-gutter-md">
+            <span class="text-[56px] leading-tight t-primary-text" lang="ar">أمانة</span>
+            <h3 class="text-headline-md" data-ar="الأمانة">Trust</h3>
+            <p class="text-body-md t-muted" data-ar="أسعار واضحة بالريال وإجابات صادقة.">Clear prices in riyals and honest answers.</p>
+          </article>
+      </div>
+    </section>
+
+    <section id="seasons" class="py-section px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+      <div class="mb-gutter-xl"><div class=""><span class="eyebrow" data-ar="المواسم">Seasons</span><h2 class="text-display-lg-mobile md:text-display-lg mt-gutter-sm"><span class="block" data-split data-ar="لحظات">Moments We</span><span class="block two-tone" data-split data-ar="نتأنّق لها">Dress For</span></h2></div></div>
+      <div class="grid lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <h3 id="season-title" class="text-display-md-mobile md:text-display-md" data-ar="أمسيات بأناقة">Evenings, made gracious</h3>
+          <p id="season-desc" class="text-body-lg t-muted" data-ar="قفاطين انسيابية وأطقم هدايا لجلسات الإفطار والسحور.">Flowing kaftans and gift sets for iftar and suhoor gatherings.</p>
+          <a href="#shop" class="pill w-fit"><span data-ar="تسوّق التشكيلة">Shop the edit</span><i><span class="material-symbols-outlined flip text-body-lg" aria-hidden="true">arrow_outward</span></i></a>
+        </div>
+        <div class="lg:col-span-8 rounded-xl overflow-hidden t-shadow h-[420px]"><img id="season-img" src="assets/img/kaftan-teal.jpg" alt="Evenings, made gracious" class="w-full h-full object-cover"></div>
+      </div>
+      <div role="tablist" class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md mt-gutter-xl"><button type="button" role="tab" data-season="0" data-img="assets/img/kaftan-teal.jpg" data-title="Evenings, made gracious" data-title-ar="أمسيات بأناقة" data-desc="Flowing kaftans and gift sets for iftar and suhoor gatherings." data-desc-ar="قفاطين انسيابية وأطقم هدايا لجلسات الإفطار والسحور." aria-selected="true" class="season-tab text-start pt-gutter-md"><span class="t-primary-text text-label-sm">01</span> <span class="font-semibold" data-ar="رمضان">Ramadan</span></button><button type="button" role="tab" data-season="1" data-img="assets/img/kaftan.jpg" data-title="Dressed for Eid morning" data-title-ar="إطلالة صباح العيد" data-desc="Occasion pieces for the whole family, ready to gift." data-desc-ar="قطع للمناسبات لكل العائلة، جاهزة للإهداء." aria-selected="false" class="season-tab text-start pt-gutter-md"><span class="t-primary-text text-label-sm">02</span> <span class="font-semibold" data-ar="العيد">Eid</span></button><button type="button" role="tab" data-season="2" data-img="assets/img/arch.jpg" data-title="Wear the colours with pride" data-title-ar="ارتدِ ألوانك بفخر" data-desc="Maroon and white edits inspired by Qatar’s National Day." data-desc-ar="تشكيلة بالعنابي والأبيض مستوحاة من اليوم الوطني القطري." aria-selected="false" class="season-tab text-start pt-gutter-md"><span class="t-primary-text text-label-sm">03</span> <span class="font-semibold" data-ar="اليوم الوطني">National Day</span></button><button type="button" role="tab" data-season="3" data-img="assets/img/abaya-detail.jpg" data-title="The details guests remember" data-title-ar="تفاصيل لا تُنسى" data-desc="Embellished abayas and signature oud for celebrations." data-desc-ar="عبايات مزيّنة وعود فاخر للأفراح." aria-selected="false" class="season-tab text-start pt-gutter-md"><span class="t-primary-text text-label-sm">04</span> <span class="font-semibold" data-ar="موسم الأعراس">Wedding Season</span></button></div>
+    </section>
+
+    <div class="marquee border-y t-border py-gutter-lg overflow-hidden">
+      <div class="marquee-track flex w-max items-center">
+        <div class="flex items-center gap-gutter-xl pe-gutter-xl"><span class="text-headline-md whitespace-nowrap" data-ar="الدوحة">Doha</span><span class="t-primary-text" aria-hidden="true">✦</span><span class="text-headline-md whitespace-nowrap" data-ar="الرياض">Riyadh</span><span class="t-primary-text" aria-hidden="true">✦</span><span class="text-headline-md whitespace-nowrap" data-ar="دبي">Dubai</span><span class="t-primary-text" aria-hidden="true">✦</span><span class="text-headline-md whitespace-nowrap" data-ar="مدينة الكويت">Kuwait City</span><span class="t-primary-text" aria-hidden="true">✦</span><span class="text-headline-md whitespace-nowrap" data-ar="المنامة">Manama</span><span class="t-primary-text" aria-hidden="true">✦</span><span class="text-headline-md whitespace-nowrap" data-ar="مسقط">Muscat</span><span class="t-primary-text" aria-hidden="true">✦</span></div>
+        <div class="flex items-center gap-gutter-xl pe-gutter-xl" aria-hidden="true"><span class="text-headline-md whitespace-nowrap" data-ar="الدوحة">Doha</span><span class="t-primary-text" aria-hidden="true">✦</span><span class="text-headline-md whitespace-nowrap" data-ar="الرياض">Riyadh</span><span class="t-primary-text" aria-hidden="true">✦</span><span class="text-headline-md whitespace-nowrap" data-ar="دبي">Dubai</span><span class="t-primary-text" aria-hidden="true">✦</span><span class="text-headline-md whitespace-nowrap" data-ar="مدينة الكويت">Kuwait City</span><span class="t-primary-text" aria-hidden="true">✦</span><span class="text-headline-md whitespace-nowrap" data-ar="المنامة">Manama</span><span class="t-primary-text" aria-hidden="true">✦</span><span class="text-headline-md whitespace-nowrap" data-ar="مسقط">Muscat</span><span class="t-primary-text" aria-hidden="true">✦</span></div>
+      </div>
+    </div>
+
+    <section id="faq" class="py-section lg:py-section-lg px-gutter-md max-w-3xl mx-auto">
+      <div class="text-center"><span class="eyebrow" data-ar="الأسئلة">Questions</span><h2 class="text-display-lg-mobile md:text-display-lg mt-gutter-sm"><span class="block" data-split data-ar="من المفيد">Good</span><span class="block two-tone" data-split data-ar="أن تعرف">to Know</span></h2></div>
+      <div class="flex flex-col gap-gutter-md mt-gutter-xl">
+          <details class="faq rounded-lg border t-border">
+            <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer text-headline-sm"><span data-ar="ما الدول التي توصلون إليها؟">Which countries do you deliver to?</span><span class="material-symbols-outlined faq-icon" aria-hidden="true">add</span></summary>
+            <p class="px-gutter-lg pb-gutter-lg text-body-md t-muted" data-ar="قطر والسعودية والإمارات والكويت والبحرين وعُمان. استبدل هذا النص بمناطق ومدد التوصيل لديك.">Qatar, Saudi Arabia, the UAE, Kuwait, Bahrain and Oman. Replace this with your delivery areas and times.</p>
+          </details>
+          <details class="faq rounded-lg border t-border">
+            <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer text-headline-sm"><span data-ar="هل يمكنني الدفع عند الاستلام؟">Can I pay cash on delivery?</span><span class="material-symbols-outlined faq-icon" aria-hidden="true">add</span></summary>
+            <p class="px-gutter-lg pb-gutter-lg text-body-md t-muted" data-ar="اذكر هنا طرق الدفع المتاحة في كل دولة.">State here which payment methods you accept in each country.</p>
+          </details>
+          <details class="faq rounded-lg border t-border">
+            <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer text-headline-sm"><span data-ar="كيف أختار مقاس العباية؟">How do I choose my abaya size?</span><span class="material-symbols-outlined faq-icon" aria-hidden="true">add</span></summary>
+            <p class="px-gutter-lg pb-gutter-lg text-body-md t-muted" data-ar="تُقاس العباية عادةً بالطول من الكتف. أرسل لنا طولك وسننصحك.">Abayas are usually measured by length from the shoulder. Send us your height and we will advise.</p>
+          </details>
+          <details class="faq rounded-lg border t-border">
+            <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer text-headline-sm"><span data-ar="هل يمكنني استبدال قطعة؟">Can I exchange an item?</span><span class="material-symbols-outlined faq-icon" aria-hidden="true">add</span></summary>
+            <p class="px-gutter-lg pb-gutter-lg text-body-md t-muted" data-ar="يمكن استبدال القطع غير المستعملة خلال ٧ أيام. استبدل هذا النص بسياستك.">Unworn items can be exchanged within 7 days. Replace this with your own policy.</p>
+          </details>
+      </div>
+    </section>
+
+    <section id="contact" class="cta-dark py-section lg:py-section-lg">
+      <div class="orb" aria-hidden="true"></div>
+      <div class="relative px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto grid lg:grid-cols-2 gap-section">
+        <div class="flex flex-col gap-gutter-lg">
+          <span class="text-label-sm uppercase tracking-[0.18em] opacity-70" data-ar="تواصل معنا">Let’s connect</span>
+          <h2 class="text-display-lg-mobile md:text-display-lg"><span class="block" data-split data-ar="أهلاً وسهلاً،">Ahlan wa sahlan.</span><span class="block opacity-60" data-split data-ar="يسعدنا أن نسمع منك.">We’d love to hear from you.</span></h2>
+          <p class="text-body-lg opacity-70 max-w-md" data-ar="احجز موعداً للقياس أو اسأل عن طلبك.">Book a fitting or ask about an order.</p>
+          <a href="https://wa.me/97400000000" target="_blank" rel="noopener" class="pill w-fit"><span data-ar="تحدّث عبر واتساب">Chat on WhatsApp</span><i><span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat</span></i></a>
+        </div>
+        <form id="contact-form" data-endpoint="" novalidate class="flex flex-col gap-gutter-md">
+          <div class="grid sm:grid-cols-2 gap-gutter-md">
+            <input id="contact-name" class="field" type="text" placeholder="Full name" data-ar-placeholder="الاسم الكامل" aria-label="Full name">
+            <input id="contact-phone" class="field" type="tel" dir="ltr" placeholder="+974" aria-label="Phone number">
+          </div>
+          <input id="contact-email" class="field" type="email" placeholder="Email" data-ar-placeholder="البريد الإلكتروني" aria-label="Email">
+          <select id="contact-subject" class="field" aria-label="Subject"><option data-ar="موعد قياس">Fitting appointment</option><option data-ar="استفسار عن طلب">Order enquiry</option><option data-ar="طلبات الجملة">Wholesale</option></select>
+          <textarea id="contact-message" class="field" rows="4" placeholder="Your message" data-ar-placeholder="رسالتك" aria-label="Message"></textarea>
+          <button type="submit" class="rounded-full t-primary-btn py-gutter-md text-label-lg font-semibold" data-ar="أرسل">Send</button>
+          <p id="contact-feedback" role="status" class="text-body-sm opacity-70"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-section px-gutter-md lg:px-gutter-xl max-w-7xl mx-auto">
+    <div class="grid md:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-md"><a href="#home" class="flex items-center gap-2 font-bold text-headline-sm" dir="ltr"><img src="assets/img/favicon.svg" alt="" class="w-8 h-8">SKYFAB <span class="font-normal t-muted hidden sm:inline" lang="ar">سكاي فاب</span></a><p class="text-body-sm t-muted" data-ar="أسلوب حياة خليجي معاصر.">Modern Gulf lifestyle.</p>
+        <form id="newsletter-form" data-endpoint="" novalidate class="flex gap-2"><input id="newsletter-email" type="email" aria-label="Email for newsletter" placeholder="Email" data-ar-placeholder="البريد الإلكتروني" class="min-w-0 flex-1 rounded-full border t-border text-body-sm"><button type="submit" class="rounded-full t-primary-btn px-gutter-md text-label-lg" data-ar="اشترك">Join</button></form>
+        <p id="newsletter-feedback" role="status" class="text-body-sm t-muted"></p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm text-body-sm"><b data-ar="استكشف">Explore</b><a class="t-muted hover:opacity-60" href="#collections" data-ar="المجموعات">Collections</a><a class="t-muted hover:opacity-60" href="#beyond" data-ar="أسلوب الحياة">Lifestyle</a><a class="t-muted hover:opacity-60" href="#shop" data-ar="المتجر">Shop</a><a class="t-muted hover:opacity-60" href="#seasons" data-ar="المواسم">Seasons</a><a class="t-muted hover:opacity-60" href="#contact" data-ar="اتصل بنا">Contact</a></div>
+      <div class="flex flex-col gap-gutter-sm text-body-sm t-muted"><b class="text-on-surface" data-ar="صالاتنا">Salons</b><span data-ar="الدوحة — أضف العنوان">Doha — add address</span><span data-ar="دبي — أضف العنوان">Dubai — add address</span><span data-ar="الرياض — أضف العنوان">Riyadh — add address</span></div>
+      <div class="flex flex-col gap-gutter-sm text-body-sm t-muted"><b class="text-on-surface" data-ar="تواصل">Connect</b><span dir="ltr" class="w-fit">+974 0000 0000</span><span>hello@skyfab.example</span><span data-ar="السبت – الخميس">Saturday – Thursday</span></div>
+    </div>
+    <p class="text-display-md-mobile md:text-display-lg two-tone my-section"><span class="block" data-ar="التراث يلهمنا.">Heritage inspires us.</span><span class="block" data-ar="وأنتم تمنحونه الحياة.">You give it life.</span></p>
+    <div class="pt-gutter-lg border-t t-border flex flex-wrap items-center justify-between gap-gutter-md text-body-sm t-muted">
+      <span>© 2026 SkyFab</span>
+      <span class="flex gap-gutter-lg"><a href="privacy.html" data-ar="الخصوصية">Privacy</a><a href="terms.html" data-ar="الشروط">Terms</a><a href="#home" data-ar="العودة للأعلى">Back to top</a></span>
+    </div>
+  </footer>
+
+  <div id="bag-drawer" hidden class="fixed inset-0 z-50">
+    <div class="absolute inset-0 bg-on-surface/60 backdrop-blur-sm" data-close></div>
+    <aside role="dialog" aria-modal="true" aria-label="Your bag" class="bag-panel absolute end-0 top-0 h-full w-full max-w-md t-surface flex flex-col p-gutter-lg rounded-s-xl t-shadow">
+      <div class="flex items-center justify-between pb-gutter-md border-b t-border"><h2 class="text-headline-md" data-ar="حقيبتك">Your Bag</h2><button type="button" data-close aria-label="Close bag" class="w-11 h-11 rounded-full border t-border flex items-center justify-center"><span class="material-symbols-outlined " aria-hidden="true">close</span></button></div>
+      <ul id="bag-items" class="flex-1 overflow-y-auto flex flex-col gap-gutter-md py-gutter-md"></ul>
+      <div class="pt-gutter-md border-t t-border flex flex-col gap-gutter-md">
+        <div class="flex justify-between text-headline-sm"><span data-ar="المجموع">Subtotal</span><span id="bag-total" class="tabular-nums"></span></div>
+        <a href="#contact" id="bag-request" data-close class="rounded-full t-primary-btn text-center py-gutter-md text-label-lg" data-ar="اطلب الآن">Request this order</a>
+      </div>
+    </aside>
+  </div>
+
+  <script src="assets/js/vendor/motion.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
